@@ -1,0 +1,46 @@
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+from .views import *
+from .bulk_upload import BulkFarmerUploadView
+router=DefaultRouter()
+router.register("farmers",FarmerViewSet,basename="farmers")
+urlpatterns=[
+    path("farmers/bulk-upload/", BulkFarmerUploadView.as_view(), name="farmer-bulk-upload"),
+    path("",include(router.urls)),
+    path("auth/device/sign-in/",DeviceSignIn.as_view()),
+    path("reference/",ReferenceView.as_view()),
+    path("reference/field-attributes/",FieldAttributesView.as_view()),
+    path("lookup/",LookupView.as_view()),
+    path("geo/my-area/",GeographyView.as_view(),{"level":"my-area"}),
+    path("geo/<str:level>/",GeographyView.as_view()),
+    path("geo/<str:level>/<str:pk>/",GeographyView.as_view()),
+    path("geo/setup/",GenericReadView.as_view()),
+    path("geo/pins/",GenericReadView.as_view()),
+    path("geo/locate/",GenericReadView.as_view()),
+    path("geo/updates/",GenericReadView.as_view()),
+    path("geo/updates/<str:pk>/",GenericReadView.as_view()),
+    path("geo/updates/pull/",GenericReadView.as_view()),
+    path("geo/basemap/",GenericReadView.as_view()),
+    path("geo/terrain/",GenericReadView.as_view()),
+    path("duplicates/",DuplicateView.as_view()),
+    path("duplicates/<int:pk>/resolve/",DuplicateView.as_view()),
+    path("otp/",OtpView.as_view()),
+    path("otp/<int:pk>/verify/",OtpView.as_view()),
+    path("sync/area-index/",GenericReadView.as_view()),
+    path("sync/upload/",GenericReadView.as_view()),
+    path("sync/changes/",GenericReadView.as_view()),
+    path("officers/assignments/me/",OfficerMeView.as_view()),
+    path("officers/roles/",GenericReadView.as_view()),
+    path("officers/roles/permissions/",GenericReadView.as_view()),
+    path("officers/roles/<int:pk>/",GenericReadView.as_view()),
+    path("officers/roles/<int:pk>/archive/",GenericReadView.as_view()),
+    path("officers/assignments/",GenericReadView.as_view()),
+    path("officers/assignments/<int:pk>/",GenericReadView.as_view()),
+    path("officers/assignments/<int:pk>/end/",GenericReadView.as_view()),
+    path("officers/people/",GenericReadView.as_view()),
+    path("officers/people/<int:pk>/move/",GenericReadView.as_view()),
+    path("officers/role-requests/",GenericReadView.as_view()),
+    path("officers/role-requests/<int:pk>/approve/",GenericReadView.as_view()),
+    path("officers/role-requests/<int:pk>/reject/",GenericReadView.as_view()),
+    path("officers/role-requests/<int:pk>/withdraw/",GenericReadView.as_view()),
+]

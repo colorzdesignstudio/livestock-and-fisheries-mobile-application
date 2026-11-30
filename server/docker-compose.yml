@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: farmer-registry-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: farmer_registry_mock
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - farmer_registry_pgdata:/var/lib/postgresql/data
+volumes:
+  farmer_registry_pgdata:

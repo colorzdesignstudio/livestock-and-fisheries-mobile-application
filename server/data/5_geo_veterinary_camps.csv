@@ -1,0 +1,886 @@
+﻿"Province ID","Province Code",Province,"District ID","District Code",District,"Vet Camp ID","Vet Camp Code","Veterinary Camp"
+1,01,Central,101,0101,Chibombo,10101,010101,"Chibombo East"
+1,01,Central,101,0101,Chibombo,10102,010102,"Chibombo West"
+1,01,Central,101,0101,Chibombo,10103,010103,Chikumbi
+1,01,Central,101,0101,Chibombo,10104,010104,Chiyuni
+1,01,Central,101,0101,Chibombo,10105,010105,Chuunga
+1,01,Central,101,0101,Chibombo,10106,010106,Ipongo
+1,01,Central,101,0101,Chibombo,10107,010107,Katuba
+1,01,Central,101,0101,Chibombo,10108,010108,"Keembe Central"
+1,01,Central,101,0101,Chibombo,10109,010109,"Keembe Ranch"
+1,01,Central,101,0101,Chibombo,10110,010110,Makoka
+1,01,Central,101,0101,Chibombo,10111,010111,Mboshya
+1,01,Central,101,0101,Chibombo,10112,010112,Mwachisompola
+1,01,Central,102,0102,Chisamba,10201,010201,Chipembi
+1,01,Central,102,0102,Chisamba,10202,010202,Chipilepile
+1,01,Central,102,0102,Chisamba,10203,010203,"Chisamba Central"
+1,01,Central,102,0102,Chisamba,10204,010204,"Chisamba West"
+1,01,Central,102,0102,Chisamba,10205,010205,Lifwabula
+1,01,Central,102,0102,Chisamba,10206,010206,Muswishi
+1,01,Central,103,0103,Chitambo,10301,010301,Chalilo
+1,01,Central,103,0103,Chitambo,10302,010302,Chitambo
+1,01,Central,103,0103,Chitambo,10303,010303,Kanona
+1,01,Central,103,0103,Chitambo,10304,010304,Masase
+1,01,Central,103,0103,Chitambo,10305,010305,Mpelembe
+1,01,Central,103,0103,Chitambo,10306,010306,Reuben
+1,01,Central,103,0103,Chitambo,10307,010307,Yoram
+1,01,Central,105,0105,Kabwe,10501,010501,"Kabwe Central"
+1,01,Central,105,0105,Kabwe,10502,010502,Mpima
+1,01,Central,105,0105,Kabwe,10503,010503,"Munga North"
+1,01,Central,105,0105,Kabwe,10504,010504,"Munga West"
+1,01,Central,105,0105,Kabwe,10505,010505,Munyama
+1,01,Central,105,0105,Kabwe,10506,010506,Waya
+1,01,Central,106,0106,Kapiri-Mposhi,10601,010601,Chibwe
+1,01,Central,106,0106,Kapiri-Mposhi,10602,010602,Chilumba
+1,01,Central,106,0106,Kapiri-Mposhi,10603,010603,Chipepo
+1,01,Central,106,0106,Kapiri-Mposhi,10604,010604,Kakwelesa
+1,01,Central,106,0106,Kapiri-Mposhi,10605,010605,"Kapiri Mposhi Central"
+1,01,Central,106,0106,Kapiri-Mposhi,10606,010606,Kato
+1,01,Central,106,0106,Kapiri-Mposhi,10607,010607,Likumbi
+1,01,Central,106,0106,Kapiri-Mposhi,10608,010608,Luanshimba
+1,01,Central,106,0106,Kapiri-Mposhi,10609,010609,Lunchu
+1,01,Central,106,0106,Kapiri-Mposhi,10610,010610,Mukonchi
+1,01,Central,106,0106,Kapiri-Mposhi,10611,010611,Mulungushi
+1,01,Central,106,0106,Kapiri-Mposhi,10612,010612,Musosoloke
+1,01,Central,106,0106,Kapiri-Mposhi,10613,010613,Nkole
+1,01,Central,107,0107,Luano,10701,010701,Chikupili
+1,01,Central,107,0107,Luano,10702,010702,Ching'ombe
+1,01,Central,107,0107,Luano,10703,010703,Kaundula
+1,01,Central,107,0107,Luano,10704,010704,"Luano Central"
+1,01,Central,107,0107,Luano,10705,010705,Lunsemfwa
+1,01,Central,108,0108,Mkushi,10801,010801,Chalata
+1,01,Central,108,0108,Mkushi,10802,010802,Fiwila
+1,01,Central,108,0108,Mkushi,10803,010803,Ilume
+1,01,Central,108,0108,Mkushi,10804,010804,Masansa
+1,01,Central,108,0108,Mkushi,10805,010805,"Mkushi Central"
+1,01,Central,108,0108,Mkushi,10806,010806,Musofu
+1,01,Central,108,0108,Mkushi,10807,010807,Nkumbi
+1,01,Central,109,0109,Mumbwa,10901,010901,Kaindu
+1,01,Central,109,0109,Mumbwa,10902,010902,Keezwa
+1,01,Central,109,0109,Mumbwa,10903,010903,Lutale
+1,01,Central,109,0109,Mumbwa,10904,010904,Moono
+1,01,Central,109,0109,Mumbwa,10905,010905,Muchabi
+1,01,Central,109,0109,Mumbwa,10906,010906,"Mumbwa Central"
+1,01,Central,109,0109,Mumbwa,10907,010907,Myooye
+1,01,Central,109,0109,Mumbwa,10908,010908,Nalubanda
+1,01,Central,109,0109,Mumbwa,10909,010909,Nalusanga
+1,01,Central,109,0109,Mumbwa,10910,010910,Nangoma
+1,01,Central,110,0110,Ngabwe,11001,011001,Chibobo
+1,01,Central,110,0110,Ngabwe,11002,011002,Chilwa
+1,01,Central,110,0110,Ngabwe,11003,011003,Luamala
+1,01,Central,110,0110,Ngabwe,11004,011004,Lukanda
+1,01,Central,110,0110,Ngabwe,11005,011005,Mutenda
+1,01,Central,110,0110,Ngabwe,11006,011006,Ngabwe
+1,01,Central,111,0111,Serenje,11101,011101,Chibale
+1,01,Central,111,0111,Serenje,11102,011102,Chisebwe
+1,01,Central,111,0111,Serenje,11103,011103,Chisomo
+1,01,Central,111,0111,Serenje,11104,011104,Kamena
+1,01,Central,111,0111,Serenje,11105,011105,Lupiya
+1,01,Central,111,0111,Serenje,11106,011106,Mapepala
+1,01,Central,111,0111,Serenje,11107,011107,Mulembo
+1,01,Central,111,0111,Serenje,11108,011108,"Serenje Central"
+1,01,Central,508,01,Shibuyunji,50801,050801,Kabile
+1,01,Central,508,01,Shibuyunji,50802,050802,Kapela
+1,01,Central,508,01,Shibuyunji,50803,050803,Kapyanga
+1,01,Central,508,01,Shibuyunji,50804,050804,Keezwa
+1,01,Central,508,01,Shibuyunji,50805,050805,Mukulaikwa
+1,01,Central,508,01,Shibuyunji,50806,050806,Shibuyunji
+2,02,Copperbelt,201,0201,Chililabombwe,20101,020101,Chimfunshi
+2,02,Copperbelt,201,0201,Chililabombwe,20102,020102,Fitobaula
+2,02,Copperbelt,201,0201,Chililabombwe,20103,020103,Kamenza
+2,02,Copperbelt,202,0202,Chingola,20201,020201,"Hippo Pool"
+2,02,Copperbelt,202,0202,Chingola,20202,020202,Ipafu
+2,02,Copperbelt,202,0202,Chingola,20203,020203,Luano
+2,02,Copperbelt,202,0202,Chingola,20204,020204,Muchinshi
+2,02,Copperbelt,202,0202,Chingola,20205,020205,Musenga
+2,02,Copperbelt,202,0202,Chingola,20206,020206,Mutenda
+2,02,Copperbelt,202,0202,Chingola,20207,020207,Mwambashi
+2,02,Copperbelt,203,0203,Kalulushi,20301,020301,Chati
+2,02,Copperbelt,203,0203,Kalulushi,20302,020302,Chembe
+2,02,Copperbelt,203,0203,Kalulushi,20303,020303,Kabombo
+2,02,Copperbelt,203,0203,Kalulushi,20304,020304,Mwambashi
+2,02,Copperbelt,204,0204,Kitwe,20401,020401,Chisokone
+2,02,Copperbelt,204,0204,Kitwe,20402,020402,Garneton
+2,02,Copperbelt,204,0204,Kitwe,20403,020403,"Kakolo A"
+2,02,Copperbelt,204,0204,Kitwe,20404,020404,"Kakolo B"
+2,02,Copperbelt,204,0204,Kitwe,20405,020405,Kamfinsa
+2,02,Copperbelt,204,0204,Kitwe,20406,020406,"Kitwe Central"
+2,02,Copperbelt,204,0204,Kitwe,20407,020407,Luongo
+2,02,Copperbelt,204,0204,Kitwe,20408,020408,Luto
+2,02,Copperbelt,204,0204,Kitwe,20409,020409,Mwekera
+2,02,Copperbelt,204,0204,Kitwe,20410,020410,"South Down"
+2,02,Copperbelt,205,0205,Luanshya,20501,020501,Citwi
+2,02,Copperbelt,205,0205,Luanshya,20502,020502,Fisenge
+2,02,Copperbelt,205,0205,Luanshya,20503,020503,Kamirende
+2,02,Copperbelt,205,0205,Luanshya,20504,020504,Kampelembe
+2,02,Copperbelt,205,0205,Luanshya,20505,020505,"Luanshya Central"
+2,02,Copperbelt,205,0205,Luanshya,20506,020506,Maposa
+2,02,Copperbelt,205,0205,Luanshya,20507,020507,"Mupata Hills"
+2,02,Copperbelt,206,0206,Lufwanyama,20601,020601,Boso
+2,02,Copperbelt,206,0206,Lufwanyama,20602,020602,"Chibanga Nselake"
+2,02,Copperbelt,206,0206,Lufwanyama,20603,020603,Kafubu
+2,02,Copperbelt,206,0206,Lufwanyama,20604,020604,Katembula
+2,02,Copperbelt,206,0206,Lufwanyama,20605,020605,Lufwanyama
+2,02,Copperbelt,206,0206,Lufwanyama,20606,020606,Mushingashi
+2,02,Copperbelt,206,0206,Lufwanyama,20607,020607,Mwelushi
+2,02,Copperbelt,206,0206,Lufwanyama,20608,020608,Shibuchinga
+2,02,Copperbelt,206,0206,Lufwanyama,20609,020609,Shimukunami
+2,02,Copperbelt,207,0207,Masaiti,20701,020701,Chiwala
+2,02,Copperbelt,207,0207,Masaiti,20702,020702,Katuba
+2,02,Copperbelt,207,0207,Masaiti,20703,020703,Masaiti
+2,02,Copperbelt,207,0207,Masaiti,20704,020704,Mimpundu
+2,02,Copperbelt,207,0207,Masaiti,20705,020705,Mutaba
+2,02,Copperbelt,207,0207,Masaiti,20706,020706,Nyenyeshi
+2,02,Copperbelt,208,0208,Mpongwe,20801,020801,Chowa
+2,02,Copperbelt,208,0208,Mpongwe,20802,020802,Ibenga
+2,02,Copperbelt,208,0208,Mpongwe,20803,020803,Kanyenda
+2,02,Copperbelt,208,0208,Mpongwe,20804,020804,Machiya
+2,02,Copperbelt,208,0208,Mpongwe,20805,020805,Mikata
+2,02,Copperbelt,208,0208,Mpongwe,20806,020806,"Mpongwe Central"
+2,02,Copperbelt,208,0208,Mpongwe,20807,020807,Musofu
+2,02,Copperbelt,208,0208,Mpongwe,20808,020808,"St Anthony"
+2,02,Copperbelt,209,0209,Mufulira,20901,020901,Kafue
+2,02,Copperbelt,209,0209,Mufulira,20902,020902,Kalindini
+2,02,Copperbelt,209,0209,Mufulira,20903,020903,Luansobe
+2,02,Copperbelt,209,0209,Mufulira,20904,020904,Mokambo
+2,02,Copperbelt,209,0209,Mufulira,20905,020905,"Mufulira Central"
+2,02,Copperbelt,209,0209,Mufulira,20906,020906,Mutundu
+2,02,Copperbelt,210,0210,Ndola,21001,021001,Kavu
+2,02,Copperbelt,210,0210,Ndola,21002,021002,Misundu
+2,02,Copperbelt,210,0210,Ndola,21003,021003,"Ndola Central"
+2,02,Copperbelt,210,0210,Ndola,21004,021004,Sakania
+3,03,Eastern,301,0301,Chadiza,30101,030101,"Chadiza Central"
+3,03,Eastern,301,0301,Chadiza,30102,030102,Chadzombe
+3,03,Eastern,301,0301,Chadiza,30103,030103,Chamandala
+3,03,Eastern,301,0301,Chadiza,30104,030104,Chanida
+3,03,Eastern,301,0301,Chadiza,30105,030105,Chilenga
+3,03,Eastern,301,0301,Chadiza,30106,030106,Kalemba
+3,03,Eastern,301,0301,Chadiza,30107,030107,Kumadzi
+3,03,Eastern,301,0301,Chadiza,30108,030108,Mangwe
+3,03,Eastern,301,0301,Chadiza,30109,030109,"Mangwe 2"
+3,03,Eastern,301,0301,Chadiza,30110,030110,Nunda
+3,03,Eastern,301,0301,Chadiza,30111,030111,Tikondane
+3,03,Eastern,301,0301,Chadiza,30112,030112,Zingalume
+3,03,Eastern,601,03,Chama,60101,060101,"Chama Central"
+3,03,Eastern,601,03,Chama,60102,060102,Chibale
+3,03,Eastern,601,03,Chama,60103,060103,Chikwa
+3,03,Eastern,601,03,Chama,60104,060104,Chilubanama
+3,03,Eastern,601,03,Chama,60105,060105,Kalovya
+3,03,Eastern,601,03,Chama,60106,060106,Kambombo
+3,03,Eastern,601,03,Chama,60107,060107,Kanyerere
+3,03,Eastern,601,03,Chama,60108,060108,Tembwe
+3,03,Eastern,310,0310,Chasefu,30404,030404,"Egichikeni East"
+3,03,Eastern,310,0310,Chasefu,30405,030405,"Egichikeni West"
+3,03,Eastern,310,0310,Chasefu,30412,030412,Lusuntha
+3,03,Eastern,311,0311,Chipangali,30201,030201,Chanje
+3,03,Eastern,311,0311,Chipangali,30203,030203,Chipangali
+3,03,Eastern,311,0311,Chipangali,30207,030207,Kalichero
+3,03,Eastern,311,0311,Chipangali,30214,030214,Mafuta
+3,03,Eastern,311,0311,Chipangali,30216,030216,Msandile
+3,03,Eastern,302,0302,Chipata,30202,030202,Chikando
+3,03,Eastern,302,0302,Chipata,30205,030205,"Chipata Central"
+3,03,Eastern,302,0302,Chipata,30206,030206,Feni
+3,03,Eastern,302,0302,Chipata,30209,030209,Kanyanja
+3,03,Eastern,302,0302,Chipata,30210,030210,Kaphinde
+3,03,Eastern,302,0302,Chipata,30213,030213,Madziatuwa
+3,03,Eastern,302,0302,Chipata,30215,030215,Mnoro
+3,03,Eastern,302,0302,Chipata,30218,030218,Mutambe
+3,03,Eastern,302,0302,Chipata,30219,030219,"Mwami Quarantine"
+3,03,Eastern,312,0312,Kasenengwa,30204,030204,Chiparamba
+3,03,Eastern,312,0312,Kasenengwa,30208,030208,Kamlaza
+3,03,Eastern,312,0312,Kasenengwa,30211,030211,Katondo
+3,03,Eastern,312,0312,Kasenengwa,30212,030212,Kwenje
+3,03,Eastern,312,0312,Kasenengwa,30217,030217,Mtenguleni
+3,03,Eastern,303,0303,Katete,30301,030301,Chilingondi
+3,03,Eastern,303,0303,Katete,30302,030302,Chinkhombe
+3,03,Eastern,303,0303,Katete,30303,030303,Chipopela
+3,03,Eastern,303,0303,Katete,30304,030304,Kafumbwe
+3,03,Eastern,303,0303,Katete,30305,030305,Kagoro
+3,03,Eastern,303,0303,Katete,30306,030306,Kameta
+3,03,Eastern,303,0303,Katete,30307,030307,"Kamphambe (AI)"
+3,03,Eastern,303,0303,Katete,30308,030308,"Katete Boma"
+3,03,Eastern,303,0303,Katete,30309,030309,Mphangwe
+3,03,Eastern,303,0303,Katete,30310,030310,Vlamkoko
+3,03,Eastern,313,0313,Lumezi,30409,030409,Lumezi
+3,03,Eastern,304,0304,Lundazi,30401,030401,Chikomeni
+3,03,Eastern,304,0304,Lundazi,30402,030402,"Chikomeni 2"
+3,03,Eastern,304,0304,Lundazi,30403,030403,Chitungulu
+3,03,Eastern,304,0304,Lundazi,30406,030406,Japhet
+3,03,Eastern,304,0304,Lundazi,30407,030407,Kanyunya
+3,03,Eastern,304,0304,Lundazi,30408,030408,"Kanyunya 2"
+3,03,Eastern,304,0304,Lundazi,30410,030410,"Lundazi Central"
+3,03,Eastern,304,0304,Lundazi,30411,030411,"Lundazi Central 2"
+3,03,Eastern,304,0304,Lundazi,30413,030413,Mphingozi
+3,03,Eastern,304,0304,Lundazi,30414,030414,Mwase
+3,03,Eastern,314,0314,Lusangazi,30711,030711,Ukwimi
+3,03,Eastern,305,0305,Mambwe,30501,030501,Kakumbi
+3,03,Eastern,305,0305,Mambwe,30502,030502,Mambwe
+3,03,Eastern,305,0305,Mambwe,30503,030503,Msoro
+3,03,Eastern,306,0306,Nyimba,30601,030601,Chipembe
+3,03,Eastern,306,0306,Nyimba,30602,030602,Luangwa
+3,03,Eastern,306,0306,Nyimba,30603,030603,"Nyimba Central 1"
+3,03,Eastern,306,0306,Nyimba,30604,030604,"Nyimba Central 2"
+3,03,Eastern,307,0307,Petauke,30701,030701,Chikuse
+3,03,Eastern,307,0307,Petauke,30702,030702,Kalindawalo
+3,03,Eastern,307,0307,Petauke,30703,030703,Manyane
+3,03,Eastern,307,0307,Petauke,30704,030704,Minga
+3,03,Eastern,307,0307,Petauke,30705,030705,Mumbi
+3,03,Eastern,307,0307,Petauke,30706,030706,"Mumbi South"
+3,03,Eastern,307,0307,Petauke,30707,030707,Mwanjawanthu
+3,03,Eastern,307,0307,Petauke,30708,030708,Nyamphande
+3,03,Eastern,307,0307,Petauke,30709,030709,"Petauke Central 1"
+3,03,Eastern,307,0307,Petauke,30710,030710,"Petauke Central 2"
+3,03,Eastern,308,0308,Sinda,30801,030801,Chataika
+3,03,Eastern,308,0308,Sinda,30802,030802,Chikalawa
+3,03,Eastern,308,0308,Sinda,30803,030803,Chimpundu
+3,03,Eastern,308,0308,Sinda,30804,030804,Mtandaza
+3,03,Eastern,308,0308,Sinda,30805,030805,Mthunya
+3,03,Eastern,308,0308,Sinda,30806,030806,Nyanje
+3,03,Eastern,308,0308,Sinda,30807,030807,Seya
+3,03,Eastern,308,0308,Sinda,30808,030808,Sinda
+3,03,Eastern,309,0309,Vubwi,30901,030901,Chigwe
+3,03,Eastern,309,0309,Vubwi,30902,030902,Chikoka
+3,03,Eastern,309,0309,Vubwi,30903,030903,Mbande
+3,03,Eastern,309,0309,Vubwi,30904,030904,Mlawe
+3,03,Eastern,309,0309,Vubwi,30905,030905,Sindemisale
+3,03,Eastern,309,0309,Vubwi,30906,030906,Vubwi
+3,03,Eastern,309,0309,Vubwi,30907,030907,"Vubwi central"
+3,03,Eastern,309,0309,Vubwi,30908,030908,Zozwe
+4,04,Luapula,401,0401,Chembe,40101,040101,"Chembe Central"
+4,04,Luapula,401,0401,Chembe,40102,040102,Chipete
+4,04,Luapula,401,0401,Chembe,40103,040103,"Kasoma Lwela"
+4,04,Luapula,401,0401,Chembe,40104,040104,Lukola
+4,04,Luapula,402,0402,Chienge,40201,040201,"Chiengi Central"
+4,04,Luapula,402,0402,Chienge,40202,040202,Chipungu
+4,04,Luapula,402,0402,Chienge,40203,040203,Mununga
+4,04,Luapula,402,0402,Chienge,40204,040204,Pensulo
+4,04,Luapula,412,0412,Chifunabuli,41102,041102,Kasaba
+4,04,Luapula,412,0412,Chifunabuli,41104,041104,Lubwe
+4,04,Luapula,412,0412,Chifunabuli,41107,041107,Mwewa
+4,04,Luapula,403,0403,Chipili,40301,040301,Chipili
+4,04,Luapula,403,0403,Chipili,40302,040302,Kalundu
+4,04,Luapula,403,0403,Chipili,40303,040303,Kamami
+4,04,Luapula,403,0403,Chipili,40304,040304,"Kaoma Makasa"
+4,04,Luapula,403,0403,Chipili,40305,040305,Matipula
+4,04,Luapula,403,0403,Chipili,40306,040306,Mukonshi
+4,04,Luapula,403,0403,Chipili,40307,040307,Mwenda
+4,04,Luapula,404,0404,Kawambwa,40401,040401,Chibote
+4,04,Luapula,404,0404,Kawambwa,40402,040402,Kanengo
+4,04,Luapula,404,0404,Kawambwa,40403,040403,"Kawambwa Central"
+4,04,Luapula,404,0404,Kawambwa,40404,040404,Luena
+4,04,Luapula,404,0404,Kawambwa,40405,040405,Mushota
+4,04,Luapula,404,0404,Kawambwa,40406,040406,Musungu
+4,04,Luapula,404,0404,Kawambwa,40407,040407,Muyembe
+4,04,Luapula,405,0405,Lunga,40501,040501,"Bwalya Mponda"
+4,04,Luapula,405,0405,Lunga,40502,040502,"Kasoma Lunga"
+4,04,Luapula,405,0405,Lunga,40503,040503,Nsamba
+4,04,Luapula,406,0406,Mansa,40601,040601,Bahati
+4,04,Luapula,406,0406,Mansa,40602,040602,Chisunka
+4,04,Luapula,406,0406,Mansa,40603,040603,Kabunda
+4,04,Luapula,406,0406,Mansa,40604,040604,Kalaba
+4,04,Luapula,406,0406,Mansa,40605,040605,Lukangaba
+4,04,Luapula,406,0406,Mansa,40606,040606,Mabumba
+4,04,Luapula,406,0406,Mansa,40607,040607,"Mansa Central"
+4,04,Luapula,406,0406,Mansa,40608,040608,Matanda
+4,04,Luapula,406,0406,Mansa,40609,040609,Musaila
+4,04,Luapula,407,0407,Milenge,40701,040701,Fibalala
+4,04,Luapula,407,0407,Milenge,40702,040702,Kabange
+4,04,Luapula,407,0407,Milenge,40703,040703,Kapalala
+4,04,Luapula,407,0407,Milenge,40704,040704,Mulumbi
+4,04,Luapula,407,0407,Milenge,40705,040705,Shitambuli
+4,04,Luapula,408,0408,Mwansabombwe,40801,040801,Lufubu
+4,04,Luapula,408,0408,Mwansabombwe,40802,040802,Mbereshi
+4,04,Luapula,408,0408,Mwansabombwe,40803,040803,Salanga
+4,04,Luapula,409,0409,Mwense,40901,040901,Chibondo
+4,04,Luapula,409,0409,Mwense,40902,040902,Mununshi
+4,04,Luapula,409,0409,Mwense,40903,040903,Munwa
+4,04,Luapula,409,0409,Mwense,40904,040904,Musangu
+4,04,Luapula,409,0409,Mwense,40905,040905,"Mwense Central"
+4,04,Luapula,410,0410,Nchelenge,41001,041001,"Nchelenge Central"
+4,04,Luapula,410,0410,Nchelenge,41002,041002,"Nchelenge North"
+4,04,Luapula,410,0410,Nchelenge,41003,041003,"Nchelenge South"
+4,04,Luapula,411,0411,Samfya,41101,041101,Chitundwa
+4,04,Luapula,411,0411,Samfya,41103,041103,Katanshya
+4,04,Luapula,411,0411,Samfya,41105,041105,Manokola
+4,04,Luapula,411,0411,Samfya,41106,041106,Mungulube
+4,04,Luapula,411,0411,Samfya,41108,041108,"Samfya Central"
+5,05,Lusaka,501,0501,Chilanga,50101,050101,Chilanga
+5,05,Lusaka,501,0501,Chilanga,50102,050102,Kasupe
+5,05,Lusaka,501,0501,Chilanga,50103,050103,Mwembeshi
+5,05,Lusaka,501,0501,Chilanga,50104,050104,Nakachenje
+5,05,Lusaka,501,0501,Chilanga,50105,050105,Namayani
+5,05,Lusaka,503,0503,Chongwe,50301,050301,Chalimbana
+5,05,Lusaka,503,0503,Chongwe,50302,050302,"Chongwe Central"
+5,05,Lusaka,503,0503,Chongwe,50303,050303,Kanakantapa
+5,05,Lusaka,503,0503,Chongwe,50304,050304,Kasenga
+5,05,Lusaka,503,0503,Chongwe,50305,050305,Kasisi
+5,05,Lusaka,503,0503,Chongwe,50306,050306,"Leopards Hill"
+5,05,Lusaka,503,0503,Chongwe,50307,050307,Luimba
+5,05,Lusaka,503,0503,Chongwe,50308,050308,Lukoshi
+5,05,Lusaka,503,0503,Chongwe,50309,050309,Mutamino
+5,05,Lusaka,503,0503,Chongwe,50310,050310,Ngwerere
+5,05,Lusaka,503,0503,Chongwe,50311,050311,Njolwe
+5,05,Lusaka,503,0503,Chongwe,50312,050312,Nyangwena
+5,05,Lusaka,503,0503,Chongwe,50313,050313,Palabana
+5,05,Lusaka,504,0504,Kafue,50401,050401,Chanyanya
+5,05,Lusaka,504,0504,Kafue,50402,050402,Chiawa
+5,05,Lusaka,504,0504,Kafue,50403,050403,Chipapa
+5,05,Lusaka,504,0504,Kafue,50404,050404,Gotagota
+5,05,Lusaka,504,0504,Kafue,50405,050405,"Kafue Central"
+5,05,Lusaka,504,0504,Kafue,50406,050406,Lukolongo
+5,05,Lusaka,504,0504,Kafue,50407,050407,Shantumbu
+5,05,Lusaka,505,0505,Luangwa,50501,050501,Chitope
+5,05,Lusaka,505,0505,Luangwa,50502,050502,Kavalamanja
+5,05,Lusaka,505,0505,Luangwa,50503,050503,"Luangwa Boma"
+5,05,Lusaka,506,0506,Lusaka,50601,050601,Kabangwe
+5,05,Lusaka,506,0506,Lusaka,50602,050602,"Lusaka Central"
+5,05,Lusaka,506,0506,Lusaka,50603,050603,Mikango
+5,05,Lusaka,507,0507,Rufunsa,50701,050701,Chinyunyu
+5,05,Lusaka,507,0507,Rufunsa,50702,050702,Mphanshya
+5,05,Lusaka,507,0507,Rufunsa,50703,050703,Nyangwena
+5,05,Lusaka,507,0507,Rufunsa,50704,050704,Rufunsa
+6,06,Muchinga,602,0602,Chinsali,60201,060201,"Chinsali Central"
+6,06,Muchinga,602,0602,Chinsali,60202,060202,Kalela
+6,06,Muchinga,602,0602,Chinsali,60203,060203,Kaso
+6,06,Muchinga,602,0602,Chinsali,60204,060204,Lubwa
+6,06,Muchinga,602,0602,Chinsali,60205,060205,Mundu
+6,06,Muchinga,602,0602,Chinsali,60206,060206,Musamanzi
+6,06,Muchinga,603,0603,Isoka,60301,060301,"Isoka Central"
+6,06,Muchinga,603,0603,Isoka,60302,060302,Kalungu
+6,06,Muchinga,603,0603,Isoka,60303,060303,Kampumbu
+6,06,Muchinga,603,0603,Isoka,60304,060304,Kapililonga
+6,06,Muchinga,603,0603,Isoka,60305,060305,Lualizi
+6,06,Muchinga,603,0603,Isoka,60306,060306,Mpandwa
+6,06,Muchinga,603,0603,Isoka,60307,060307,Mukwavi
+6,06,Muchinga,603,0603,Isoka,60308,060308,Ntipo
+6,06,Muchinga,603,0603,Isoka,60309,060309,Nzoche
+6,06,Muchinga,604,0604,Kanchibiya,60401,060401,Chibaye
+6,06,Muchinga,604,0604,Kanchibiya,60402,060402,Chikwanda
+6,06,Muchinga,604,0604,Kanchibiya,60403,060403,Kabulamwiko
+6,06,Muchinga,604,0604,Kanchibiya,60404,060404,Katibunga
+6,06,Muchinga,604,0604,Kanchibiya,60405,060405,Lukulu
+6,06,Muchinga,604,0604,Kanchibiya,60406,060406,Mufubushi
+6,06,Muchinga,604,0604,Kanchibiya,60407,060407,Salamo
+6,06,Muchinga,605,0605,"Lavushi Manda",60501,060501,Chibaye
+6,06,Muchinga,605,0605,"Lavushi Manda",60502,060502,Chikwanda
+6,06,Muchinga,605,0605,"Lavushi Manda",60503,060503,Kabulamwiko
+6,06,Muchinga,605,0605,"Lavushi Manda",60504,060504,Katibunga
+6,06,Muchinga,605,0605,"Lavushi Manda",60505,060505,Lukulu
+6,06,Muchinga,605,0605,"Lavushi Manda",60506,060506,Mufubushi
+6,06,Muchinga,605,0605,"Lavushi Manda",60507,060507,Salamo
+6,06,Muchinga,606,0606,Mafinga,60601,060601,Mulekatembo
+6,06,Muchinga,606,0606,Mafinga,60602,060602,Muyombe
+6,06,Muchinga,606,0606,Mafinga,60603,060603,Mwenewisi
+6,06,Muchinga,606,0606,Mafinga,60604,060604,Nachisitu
+6,06,Muchinga,606,0606,Mafinga,60605,060605,Thendere
+6,06,Muchinga,606,0606,Mafinga,60606,060606,Wenela
+6,06,Muchinga,607,0607,Mpika,60701,060701,Chibaye
+6,06,Muchinga,607,0607,Mpika,60702,060702,Chikwanda
+6,06,Muchinga,607,0607,Mpika,60703,060703,Kabulamwiko
+6,06,Muchinga,607,0607,Mpika,60704,060704,Katibunga
+6,06,Muchinga,607,0607,Mpika,60705,060705,Lukulu
+6,06,Muchinga,607,0607,Mpika,60706,060706,"Mpika Central"
+6,06,Muchinga,607,0607,Mpika,60707,060707,Mufubushi
+6,06,Muchinga,607,0607,Mpika,60708,060708,Salamo
+6,06,Muchinga,608,0608,Nakonde,60801,060801,Ilola
+6,06,Muchinga,608,0608,Nakonde,60802,060802,Kantongo
+6,06,Muchinga,608,0608,Nakonde,60803,060803,Kaombwe
+6,06,Muchinga,608,0608,Nakonde,60804,060804,Makunga
+6,06,Muchinga,608,0608,Nakonde,60805,060805,Mwenzo
+6,06,Muchinga,608,0608,Nakonde,60806,060806,"Nakonde Central"
+6,06,Muchinga,608,0608,Nakonde,60807,060807,Ndingindi
+6,06,Muchinga,608,0608,Nakonde,60808,060808,Ntatumbila
+6,06,Muchinga,608,0608,Nakonde,60809,060809,Nteko
+6,06,Muchinga,608,0608,Nakonde,60810,060810,Shemu
+6,06,Muchinga,609,0609,Shiwang'andu,60901,060901,Ilondola
+6,06,Muchinga,609,0609,Shiwang'andu,60902,060902,Konja
+6,06,Muchinga,609,0609,Shiwang'andu,60903,060903,Lwanya
+6,06,Muchinga,609,0609,Shiwang'andu,60904,060904,Matumbo
+6,06,Muchinga,609,0609,Shiwang'andu,60905,060905,Mwenge
+6,06,Muchinga,609,0609,Shiwang'andu,60906,060906,"Shiwang'andu Central"
+7,07,Northern,701,0701,Chilubi,70101,070101,Chaba
+7,07,Northern,701,0701,Chilubi,70102,070102,Chifwenge
+7,07,Northern,701,0701,Chilubi,70103,070103,"Chilubi Central"
+7,07,Northern,701,0701,Chilubi,70104,070104,Chitunkubwe
+7,07,Northern,701,0701,Chilubi,70105,070105,Matipa
+7,07,Northern,701,0701,Chilubi,70106,070106,Mubili
+7,07,Northern,701,0701,Chilubi,70107,070107,Muchinshi
+7,07,Northern,702,0702,Kaputa,70201,070201,Chipili
+7,07,Northern,702,0702,Kaputa,70202,070202,Chocha
+7,07,Northern,702,0702,Kaputa,70203,070203,"Kaputa Central"
+7,07,Northern,702,0702,Kaputa,70204,070204,Kasepa
+7,07,Northern,703,0703,Kasama,70301,070301,Chilongoshi
+7,07,Northern,703,0703,Kasama,70302,070302,Chilufya
+7,07,Northern,703,0703,Kasama,70303,070303,Chiombo
+7,07,Northern,703,0703,Kasama,70304,070304,"Kasama Central"
+7,07,Northern,703,0703,Kasama,70305,070305,"Kasonde Chisuna"
+7,07,Northern,703,0703,Kasama,70306,070306,Musa
+7,07,Northern,703,0703,Kasama,70307,070307,Ngoli
+7,07,Northern,703,0703,Kasama,70308,070308,"Nkole Mfumu"
+7,07,Northern,703,0703,Kasama,70309,070309,Selu
+7,07,Northern,704,0704,Lunte,70401,070401,Chitoshi
+7,07,Northern,704,0704,Lunte,70402,070402,Chiwala
+7,07,Northern,704,0704,Lunte,70403,070403,Kapatu
+7,07,Northern,704,0704,Lunte,70404,070404,Luangwa
+7,07,Northern,704,0704,Lunte,70405,070405,Mporokoso
+7,07,Northern,704,0704,Lunte,70406,070406,"Mukupa Kaoma"
+7,07,Northern,704,0704,Lunte,70407,070407,Mwange
+7,07,Northern,712,0712,Lupososhi,101622,071206,Chibaye
+7,07,Northern,712,0712,Lupososhi,101617,071201,Chungu
+7,07,Northern,712,0712,Lupososhi,101623,071207,Katuta
+7,07,Northern,712,0712,Lupososhi,101618,071202,Mapulanga
+7,07,Northern,712,0712,Lupososhi,101619,071203,Mufili
+7,07,Northern,712,0712,Lupososhi,101620,071204,Mutondo
+7,07,Northern,712,0712,Lupososhi,101621,071205,Nsombo
+7,07,Northern,705,0705,Luwingu,70501,070501,Chifwile
+7,07,Northern,705,0705,Luwingu,70502,070502,Chulungoma
+7,07,Northern,705,0705,Luwingu,70503,070503,Chungu
+7,07,Northern,705,0705,Luwingu,70504,070504,Katuta
+7,07,Northern,705,0705,Luwingu,70505,070505,"Luwingu Central"
+7,07,Northern,705,0705,Luwingu,70506,070506,Tungati
+7,07,Northern,706,0706,Mbala,70601,070601,Chindo
+7,07,Northern,706,0706,Mbala,70602,070602,Chozi
+7,07,Northern,706,0706,Mbala,70603,070603,Kaka
+7,07,Northern,706,0706,Mbala,70604,070604,Kakungu
+7,07,Northern,706,0706,Mbala,70605,070605,Kapufi
+7,07,Northern,706,0706,Mbala,70606,070606,Kaseshya
+7,07,Northern,706,0706,Mbala,70607,070607,Kawimbe
+7,07,Northern,706,0706,Mbala,70608,070608,Lunzua
+7,07,Northern,706,0706,Mbala,70609,070609,Mambwe
+7,07,Northern,706,0706,Mbala,70610,070610,Masamba
+7,07,Northern,706,0706,Mbala,70611,070611,"Mbala Central"
+7,07,Northern,706,0706,Mbala,70612,070612,Mphande
+7,07,Northern,706,0706,Mbala,70613,070613,Mwamba
+7,07,Northern,706,0706,Mbala,70614,070614,Sikalembe
+7,07,Northern,707,0707,Mporokoso,70701,070701,Chitoshi
+7,07,Northern,707,0707,Mporokoso,70702,070702,Chiwala
+7,07,Northern,707,0707,Mporokoso,70703,070703,Kapatu
+7,07,Northern,707,0707,Mporokoso,70704,070704,Luangwa
+7,07,Northern,707,0707,Mporokoso,70705,070705,Mporokoso
+7,07,Northern,707,0707,Mporokoso,70706,070706,"Mukupa Kaoma"
+7,07,Northern,707,0707,Mporokoso,70707,070707,Mwange
+7,07,Northern,708,0708,Mpulungu,70801,070801,Chibote
+7,07,Northern,708,0708,Mpulungu,70802,070802,Chinakila
+7,07,Northern,708,0708,Mpulungu,70803,070803,Chitimbwa
+7,07,Northern,708,0708,Mpulungu,70804,070804,Isoko
+7,07,Northern,708,0708,Mpulungu,70805,070805,Iyendwe
+7,07,Northern,708,0708,Mpulungu,70806,070806,Kalonda
+7,07,Northern,708,0708,Mpulungu,70807,070807,Kalongolo
+7,07,Northern,708,0708,Mpulungu,70808,070808,Kopeka
+7,07,Northern,708,0708,Mpulungu,70809,070809,"Mpulungu Central"
+7,07,Northern,708,0708,Mpulungu,70810,070810,Musombizi
+7,07,Northern,708,0708,Mpulungu,70811,070811,Vyamba
+7,07,Northern,709,0709,Mungwi,70901,070901,Chimbola
+7,07,Northern,709,0709,Mungwi,70902,070902,Chonya
+7,07,Northern,709,0709,Mungwi,70903,070903,Kafusha
+7,07,Northern,709,0709,Mungwi,70904,070904,Kampamba
+7,07,Northern,709,0709,Mungwi,70905,070905,Kayambi
+7,07,Northern,709,0709,Mungwi,70906,070906,Lubala
+7,07,Northern,709,0709,Mungwi,70907,070907,Makasa
+7,07,Northern,709,0709,Mungwi,70908,070908,Malole
+7,07,Northern,709,0709,Mungwi,70909,070909,"Mukuka Mfumu"
+7,07,Northern,709,0709,Mungwi,70910,070910,Mumba
+7,07,Northern,709,0709,Mungwi,70911,070911,"Mungwi Central"
+7,07,Northern,709,0709,Mungwi,70912,070912,Peleti
+7,07,Northern,710,0710,Nsama,71001,071001,Chishela
+7,07,Northern,710,0710,Nsama,71002,071002,Kakoma
+7,07,Northern,710,0710,Nsama,71003,071003,Munyele
+7,07,Northern,710,0710,Nsama,71004,071004,"Nsama Central"
+7,07,Northern,710,0710,Nsama,71005,071005,Nsumbu
+7,07,Northern,711,0711,Senga-Hill,71101,071101,Chindo
+7,07,Northern,711,0711,Senga-Hill,71102,071102,Chozi
+7,07,Northern,711,0711,Senga-Hill,71103,071103,Kaka
+7,07,Northern,711,0711,Senga-Hill,71104,071104,Kakungu
+7,07,Northern,711,0711,Senga-Hill,71105,071105,Kapufi
+7,07,Northern,711,0711,Senga-Hill,71106,071106,Kaseshya
+7,07,Northern,711,0711,Senga-Hill,71107,071107,Lunzua
+7,07,Northern,711,0711,Senga-Hill,71108,071108,Mambwe
+7,07,Northern,711,0711,Senga-Hill,71109,071109,Masamba
+7,07,Northern,711,0711,Senga-Hill,71110,071110,Maule
+7,07,Northern,711,0711,Senga-Hill,71111,071111,Mphande
+7,07,Northern,711,0711,Senga-Hill,71112,071112,Nondo
+7,07,Northern,711,0711,Senga-Hill,71113,071113,Nsokolo
+7,07,Northern,711,0711,Senga-Hill,71114,071114,Senga
+7,07,Northern,711,0711,Senga-Hill,71115,071115,Sikalembe
+8,08,Northwestern,801,0801,Chavuma,80101,080101,"Chavuma Central"
+8,08,Northwestern,801,0801,Chavuma,80102,080102,Chivombo
+8,08,Northwestern,801,0801,Chavuma,80103,080103,Kambuya
+8,08,Northwestern,801,0801,Chavuma,80104,080104,Likoma
+8,08,Northwestern,801,0801,Chavuma,80105,080105,Lingundu
+8,08,Northwestern,801,0801,Chavuma,80106,080106,Lukolwe
+8,08,Northwestern,801,0801,Chavuma,80107,080107,Nguvu
+8,08,Northwestern,801,0801,Chavuma,80108,080108,Nyanthanda
+8,08,Northwestern,801,0801,Chavuma,80109,080109,Sanjongo
+8,08,Northwestern,802,0802,Ikelenge,80201,080201,Ikelenge
+8,08,Northwestern,802,0802,Ikelenge,80202,080202,Jimbe
+8,08,Northwestern,802,0802,Ikelenge,80203,080203,Mukangala
+8,08,Northwestern,802,0802,Ikelenge,80204,080204,Nyakaseya
+8,08,Northwestern,803,0803,Kabompo,80301,080301,Chikenge
+8,08,Northwestern,803,0803,Kabompo,80302,080302,Chikonkwelo
+8,08,Northwestern,803,0803,Kabompo,80303,080303,Dikolong'a
+8,08,Northwestern,803,0803,Kabompo,80304,080304,"Kabompo Central"
+8,08,Northwestern,803,0803,Kabompo,80305,080305,Kabulamema
+8,08,Northwestern,803,0803,Kabompo,80306,080306,Kalwilo
+8,08,Northwestern,803,0803,Kabompo,80307,080307,Kayombo
+8,08,Northwestern,803,0803,Kabompo,80308,080308,Maveve
+8,08,Northwestern,803,0803,Kabompo,80309,080309,Mumbeji
+8,08,Northwestern,803,0803,Kabompo,80310,080310,Ndungo
+8,08,Northwestern,803,0803,Kabompo,80311,080311,Nkulwashi
+8,08,Northwestern,803,0803,Kabompo,80312,080312,Watopa
+8,08,Northwestern,804,0804,Kalumbila,80401,080401,Chisasa
+8,08,Northwestern,804,0804,Kalumbila,80402,080402,Kalumbila
+8,08,Northwestern,804,0804,Kalumbila,80403,080403,Kisasa
+8,08,Northwestern,804,0804,Kalumbila,80404,080404,Wamafwa
+8,08,Northwestern,805,0805,Kasempa,80501,080501,Dengwe
+8,08,Northwestern,805,0805,Kasempa,80502,080502,Kanongo
+8,08,Northwestern,805,0805,Kasempa,80503,080503,Kantenda
+8,08,Northwestern,805,0805,Kasempa,80504,080504,"Kasempa Central"
+8,08,Northwestern,805,0805,Kasempa,80505,080505,Kelongwa
+8,08,Northwestern,805,0805,Kasempa,80506,080506,Lunga
+8,08,Northwestern,805,0805,Kasempa,80507,080507,Mpungu
+8,08,Northwestern,805,0805,Kasempa,80508,080508,Mukunashi
+8,08,Northwestern,805,0805,Kasempa,80509,080509,Njenga
+8,08,Northwestern,805,0805,Kasempa,80510,080510,Nselauke
+8,08,Northwestern,805,0805,Kasempa,80511,080511,Shivuma
+8,08,Northwestern,806,0806,Manyinga,80601,080601,Chitampalova
+8,08,Northwestern,806,0806,Manyinga,80602,080602,Kambululu
+8,08,Northwestern,806,0806,Manyinga,80603,080603,Kashinakanji
+8,08,Northwestern,806,0806,Manyinga,80604,080604,Kawanda
+8,08,Northwestern,806,0806,Manyinga,80605,080605,Litoya
+8,08,Northwestern,806,0806,Manyinga,80606,080606,Lusongwa
+8,08,Northwestern,806,0806,Manyinga,80607,080607,"Manyinga Central"
+8,08,Northwestern,806,0806,Manyinga,80608,080608,Mukosho
+8,08,Northwestern,806,0806,Manyinga,80609,080609,Ndunga
+8,08,Northwestern,807,0807,Mufumbwe,80701,080701,Chizera
+8,08,Northwestern,807,0807,Mufumbwe,80702,080702,Kabipupu
+8,08,Northwestern,807,0807,Mufumbwe,80703,080703,Kashima
+8,08,Northwestern,807,0807,Mufumbwe,80704,080704,Lalafuta
+8,08,Northwestern,807,0807,Mufumbwe,80705,080705,Matushi
+8,08,Northwestern,807,0807,Mufumbwe,80706,080706,Miluji
+8,08,Northwestern,807,0807,Mufumbwe,80707,080707,Mushima
+8,08,Northwestern,807,0807,Mufumbwe,80708,080708,Nyansonso
+8,08,Northwestern,807,0807,Mufumbwe,80709,080709,Shukwe
+8,08,Northwestern,808,0808,Mushindamo,80801,080801,"Chafukuma West"
+8,08,Northwestern,808,0808,Mushindamo,80802,080802,Kainamfumu
+8,08,Northwestern,808,0808,Mushindamo,80803,080803,Kakombe
+8,08,Northwestern,808,0808,Mushindamo,80804,080804,Luamala
+8,08,Northwestern,808,0808,Mushindamo,80805,080805,"Mushundamo Border Post"
+8,08,Northwestern,808,0808,Mushindamo,80806,080806,"St Dorothy"
+8,08,Northwestern,809,0809,Mwinilunga,80901,080901,Chibwika
+8,08,Northwestern,809,0809,Mwinilunga,80902,080902,Chioma
+8,08,Northwestern,809,0809,Mwinilunga,80903,080903,Kakoma
+8,08,Northwestern,809,0809,Mwinilunga,80904,080904,Kamapanda
+8,08,Northwestern,809,0809,Mwinilunga,80905,080905,Kanyama
+8,08,Northwestern,809,0809,Mwinilunga,80906,080906,Lumwana
+8,08,Northwestern,809,0809,Mwinilunga,80907,080907,Lwau
+8,08,Northwestern,809,0809,Mwinilunga,80908,080908,Makangu
+8,08,Northwestern,809,0809,Mwinilunga,80909,080909,"Mwinilunga Central"
+8,08,Northwestern,809,0809,Mwinilunga,80910,080910,Ntambu
+8,08,Northwestern,810,0810,Solwezi,81001,081001,Kapijimpanga
+8,08,Northwestern,810,0810,Solwezi,81002,081002,Kyafukuma
+8,08,Northwestern,810,0810,Solwezi,81003,081003,Mapunga
+8,08,Northwestern,810,0810,Solwezi,81004,081004,Mujimanzovu
+8,08,Northwestern,810,0810,Solwezi,81005,081005,Mumena
+8,08,Northwestern,810,0810,Solwezi,81006,081006,Mutanda
+8,08,Northwestern,810,0810,Solwezi,81007,081007,"Solwezi Central"
+8,08,Northwestern,810,0810,Solwezi,81008,081008,"St Francis"
+8,08,Northwestern,811,0811,Zambezi,81101,081101,"Chinyama Litapi"
+8,08,Northwestern,811,0811,Zambezi,81102,081102,Chinyingi
+8,08,Northwestern,811,0811,Zambezi,81103,081103,Chitokoloki
+8,08,Northwestern,811,0811,Zambezi,81104,081104,Dipalata
+9,09,Southern,901,0901,Chikankata,90101,90101,Chaya
+9,09,Southern,901,0901,Chikankata,90102,90102,Malala
+9,09,Southern,901,0901,Chikankata,90103,90103,Nadezwe
+9,09,Southern,901,0901,Chikankata,90104,90104,Naluama
+9,09,Southern,901,0901,Chikankata,90105,90105,Nameembo
+9,09,Southern,901,0901,Chikankata,90106,90106,Nansenga
+9,09,Southern,502,09,Chirundu,50201,050201,Chikanzaya
+9,09,Southern,502,09,Chirundu,50202,050202,"Chirundu Central"
+9,09,Southern,502,09,Chirundu,50203,050203,Lusitu
+9,09,Southern,502,09,Chirundu,50204,050204,Mbendele
+9,09,Southern,502,09,Chirundu,50205,050205,Siangwenu
+9,09,Southern,502,09,Chirundu,50206,050206,Sikongo
+9,09,Southern,902,0902,Choma,90210,090210,Mapanza
+9,09,Southern,902,0902,Choma,90211,090211,Masuku
+9,09,Southern,902,0902,Choma,90212,090212,Mbabala
+9,09,Southern,902,0902,Choma,90213,090213,Mochipapa
+9,09,Southern,902,0902,Choma,90214,090214,Muntanga
+9,09,Southern,902,0902,Choma,90215,090215,Nakeempa
+9,09,Southern,902,0902,Choma,90216,090216,Namoonza
+9,09,Southern,902,0902,Choma,90217,090217,Siamaluba
+9,09,Southern,902,0902,Choma,90218,090218,Sikatumba
+9,09,Southern,902,0902,Choma,90219,090219,Simaubi
+9,09,Southern,902,0902,Choma,90220,090220,Sinalungu
+9,09,Southern,903,0903,Gwembe,90301,090301,Bbondo
+9,09,Southern,903,0903,Gwembe,90302,090302,Chaamwe
+9,09,Southern,903,0903,Gwembe,90303,090303,Chipepo
+9,09,Southern,903,0903,Gwembe,90304,090304,"Gwembe Central"
+9,09,Southern,903,0903,Gwembe,90305,090305,"Jumbo Sompani"
+9,09,Southern,903,0903,Gwembe,90306,090306,Kole
+9,09,Southern,903,0903,Gwembe,90307,090307,Luumbo
+9,09,Southern,903,0903,Gwembe,90308,090308,Makuyu
+9,09,Southern,903,0903,Gwembe,90309,090309,Munyumbwe
+9,09,Southern,903,0903,Gwembe,90310,090310,Siampande
+9,09,Southern,903,0903,Gwembe,90311,090311,Sinafala
+9,09,Southern,903,0903,Gwembe,90312,090312,Syabamba
+9,09,Southern,104,0914,Itezhi-Tezhi,10401,010401,Babizhi
+9,09,Southern,104,0914,Itezhi-Tezhi,10402,010402,Banamwaze
+9,09,Southern,104,0914,Itezhi-Tezhi,10403,010403,Basanga
+9,09,Southern,104,0914,Itezhi-Tezhi,10404,010404,Itezhi-tezhi
+9,09,Southern,104,0914,Itezhi-Tezhi,10405,010405,Kaingu
+9,09,Southern,104,0914,Itezhi-Tezhi,10406,010406,Lubanda
+9,09,Southern,104,0914,Itezhi-Tezhi,10407,010407,Luchena
+9,09,Southern,104,0914,Itezhi-Tezhi,10408,010408,Luubwe
+9,09,Southern,104,0914,Itezhi-Tezhi,10409,010409,Makunku
+9,09,Southern,104,0914,Itezhi-Tezhi,10410,010410,Muunga
+9,09,Southern,104,0914,Itezhi-Tezhi,10411,010411,Nanzhila
+9,09,Southern,904,0904,Kalomo,90401,090401,Bbilili
+9,09,Southern,904,0904,Kalomo,90402,090402,Chifusa
+9,09,Southern,904,0904,Kalomo,90403,090403,Chiidi
+9,09,Southern,904,0904,Kalomo,90404,090404,Dabali
+9,09,Southern,904,0904,Kalomo,90405,090405,Dimbwe
+9,09,Southern,904,0904,Kalomo,90406,090406,Kabanga
+9,09,Southern,904,0904,Kalomo,90407,090407,"Kalomo Central"
+9,09,Southern,904,0904,Kalomo,90408,090408,Kanchele
+9,09,Southern,904,0904,Kalomo,90409,090409,Kauwe
+9,09,Southern,904,0904,Kalomo,90410,090410,"Luatembo (Kalomo)"
+9,09,Southern,904,0904,Kalomo,90411,090411,Lubombo
+9,09,Southern,904,0904,Kalomo,90412,090412,Lungunya
+9,09,Southern,904,0904,Kalomo,90413,090413,Mabombo
+9,09,Southern,904,0904,Kalomo,90414,090414,Malende
+9,09,Southern,904,0904,Kalomo,90415,090415,Matondo
+9,09,Southern,904,0904,Kalomo,90416,090416,Mayoba
+9,09,Southern,904,0904,Kalomo,90417,090417,Mkandanzovu
+9,09,Southern,904,0904,Kalomo,90418,090418,Moonde
+9,09,Southern,904,0904,Kalomo,90419,090419,Mubanga
+9,09,Southern,904,0904,Kalomo,90420,090420,Mukwela
+9,09,Southern,904,0904,Kalomo,90421,090421,Munyeke
+9,09,Southern,904,0904,Kalomo,90422,090422,Nazilongo
+9,09,Southern,904,0904,Kalomo,90423,090423,"Number 3"
+9,09,Southern,904,0904,Kalomo,90424,090424,Omba
+9,09,Southern,904,0904,Kalomo,90425,090425,Siachitema
+9,09,Southern,904,0904,Kalomo,90426,090426,Siamafumba
+9,09,Southern,904,0904,Kalomo,90427,090427,Sipatunyana
+9,09,Southern,905,0905,Kazungula,90501,090501,Bombwe
+9,09,Southern,905,0905,Kazungula,90502,090502,Katapazi
+9,09,Southern,905,0905,Kazungula,90503,090503,Kazungula
+9,09,Southern,905,0905,Kazungula,90504,090504,Makunka
+9,09,Southern,905,0905,Kazungula,90505,090505,Matanki
+9,09,Southern,905,0905,Kazungula,90506,090506,Moomba
+9,09,Southern,905,0905,Kazungula,90507,090507,Mukuni
+9,09,Southern,905,0905,Kazungula,90508,090508,Musokotwane
+9,09,Southern,905,0905,Kazungula,90509,090509,Nguba
+9,09,Southern,905,0905,Kazungula,90510,090510,Ngwezi
+9,09,Southern,905,0905,Kazungula,90511,090511,Nyawa
+9,09,Southern,905,0905,Kazungula,90512,090512,Sikaunzwe
+9,09,Southern,905,0905,Kazungula,90513,090513,Simango
+9,09,Southern,906,0906,Livingstone,90601,090601,"Livingstone Central"
+9,09,Southern,906,0906,Livingstone,90602,090602,Simoonga
+9,09,Southern,907,0907,Mazabuka,90701,090701,Chalimbana
+9,09,Southern,907,0907,Mazabuka,90702,090702,Hanjalika
+9,09,Southern,907,0907,Mazabuka,90703,090703,"Kalamba Bakali"
+9,09,Southern,907,0907,Mazabuka,90704,090704,"Lubombo North"
+9,09,Southern,907,0907,Mazabuka,90705,090705,"Lubombo South"
+9,09,Southern,907,0907,Mazabuka,90706,090706,"Mazabuka Central"
+9,09,Southern,907,0907,Mazabuka,90707,090707,"Nega Nega"
+9,09,Southern,907,0907,Mazabuka,90708,090708,Ngwezi
+9,09,Southern,907,0907,Mazabuka,90709,090709,Nkonkola
+9,09,Southern,907,0907,Mazabuka,90710,090710,Sikalozia
+9,09,Southern,908,0908,Monze,90801,090801,Bbombo
+9,09,Southern,908,0908,Monze,90802,090802,Bweengwa
+9,09,Southern,908,0908,Monze,90803,090803,Chisekesi
+9,09,Southern,908,0908,Monze,90804,090804,Chuunka
+9,09,Southern,908,0908,Monze,90805,090805,Hakunkula/Lochnivar
+9,09,Southern,908,0908,Monze,90806,090806,Hamangaba
+9,09,Southern,908,0908,Monze,90807,090807,Hamapande
+9,09,Southern,908,0908,Monze,90808,090808,Hamavwa
+9,09,Southern,908,0908,Monze,90809,090809,Hatontola
+9,09,Southern,908,0908,Monze,90810,090810,Hufwa
+9,09,Southern,908,0908,Monze,90811,090811,Katimba
+9,09,Southern,908,0908,Monze,90812,090812,Kayuni
+9,09,Southern,908,0908,Monze,90813,090813,Keemba
+9,09,Southern,908,0908,Monze,90814,090814,Monze
+9,09,Southern,908,0908,Monze,90815,090815,Monzwe
+9,09,Southern,908,0908,Monze,90816,090816,Munyenze
+9,09,Southern,908,0908,Monze,90817,090817,Muyobe/Malende
+9,09,Southern,908,0908,Monze,90818,090818,Nadongo
+9,09,Southern,908,0908,Monze,90819,090819,Nakansangwe
+9,09,Southern,908,0908,Monze,90820,090820,Namilongwe
+9,09,Southern,908,0908,Monze,90821,090821,Njola
+9,09,Southern,908,0908,Monze,90822,090822,Nteme
+9,09,Southern,908,0908,Monze,90823,090823,Siakasenke
+9,09,Southern,908,0908,Monze,90824,090824,Sikabenga
+9,09,Southern,908,0908,Monze,90825,090825,"Silwiili A"
+9,09,Southern,908,0908,Monze,90826,090826,"Silwiili B"
+9,09,Southern,908,0908,Monze,90827,090827,Ufwenuka
+9,09,Southern,909,0909,Namwala,90901,090901,Baambwe
+9,09,Southern,909,0909,Namwala,90902,090902,Chitongo
+9,09,Southern,909,0909,Namwala,90903,090903,Itapa
+9,09,Southern,909,0909,Namwala,90904,090904,Kabulamwanda
+9,09,Southern,909,0909,Namwala,90905,090905,Kantengwa
+9,09,Southern,909,0909,Namwala,90906,090906,Katantila
+9,09,Southern,909,0909,Namwala,90907,090907,Maala
+9,09,Southern,909,0909,Namwala,90908,090908,Moobola
+9,09,Southern,909,0909,Namwala,90909,090909,Muchila
+9,09,Southern,909,0909,Namwala,90910,090910,Nakamboma
+9,09,Southern,909,0909,Namwala,90911,090911,Namusonde
+9,09,Southern,909,0909,Namwala,90912,090912,"Namwala Central"
+9,09,Southern,909,0909,Namwala,90913,090913,Ndema
+9,09,Southern,909,0909,Namwala,90914,090914,Ngabo
+9,09,Southern,910,0910,Pemba,91001,091001,Choompa
+9,09,Southern,910,0910,Pemba,91002,091002,Habazoka
+9,09,Southern,910,0910,Pemba,91003,091003,Hajamba
+9,09,Southern,910,0910,Pemba,91004,091004,Kanchomba
+9,09,Southern,910,0910,Pemba,91005,091005,Kasiya
+9,09,Southern,910,0910,Pemba,91006,091006,Munyona
+9,09,Southern,910,0910,Pemba,91007,091007,Muzoka
+9,09,Southern,910,0910,Pemba,91008,091008,Pemba
+9,09,Southern,910,0910,Pemba,91009,091009,Siatambo
+9,09,Southern,910,0910,Pemba,91010,091010,Zimunya
+9,09,Southern,911,0911,Siavonga,91101,091101,Bakasa
+9,09,Southern,911,0911,Siavonga,91102,091102,Chaanga
+9,09,Southern,911,0911,Siavonga,91103,091103,Chalokwa
+9,09,Southern,911,0911,Siavonga,91104,091104,Chikanzaya
+9,09,Southern,911,0911,Siavonga,91105,091105,Dibwi
+9,09,Southern,911,0911,Siavonga,91106,091106,Lukwechele
+9,09,Southern,911,0911,Siavonga,91107,091107,Lusengazi
+9,09,Southern,911,0911,Siavonga,91108,091108,Lusitu
+9,09,Southern,911,0911,Siavonga,91109,091109,Manchanwva
+9,09,Southern,911,0911,Siavonga,91110,091110,Siamwinga
+9,09,Southern,911,0911,Siavonga,91111,091111,"Siavonga Central"
+9,09,Southern,911,0911,Siavonga,91112,091112,Simamba
+9,09,Southern,911,0911,Siavonga,91113,091113,Sinadambwe/Sianyoolo
+9,09,Southern,912,0912,Sinazongwe,91201,091201,"Buleya Malima"
+9,09,Southern,912,0912,Sinazongwe,91202,091202,Chiyabi/Sinamalima
+9,09,Southern,912,0912,Sinazongwe,91203,091203,Kanchindu
+9,09,Southern,912,0912,Sinazongwe,91204,091204,Maamba
+9,09,Southern,912,0912,Sinazongwe,91205,091205,Makuku
+9,09,Southern,912,0912,Sinazongwe,91206,091206,Siameja
+9,09,Southern,912,0912,Sinazongwe,91207,091207,Sinakasikili
+9,09,Southern,912,0912,Sinazongwe,91208,091208,Sinazeze
+9,09,Southern,912,0912,Sinazongwe,91209,091209,"Sinazongwe Central"
+9,09,Southern,913,0913,Zimba,91301,091301,Chalimongela
+9,09,Southern,913,0913,Zimba,91302,091302,Chidi
+9,09,Southern,913,0913,Zimba,91303,091303,Kanyanga
+9,09,Southern,913,0913,Zimba,91304,091304,Luyaba
+9,09,Southern,913,0913,Zimba,91305,091305,Mangonda
+9,09,Southern,913,0913,Zimba,91306,091306,Mbwiko
+9,09,Southern,913,0913,Zimba,91307,091307,Mulamfu
+9,09,Southern,913,0913,Zimba,91308,091308,Siamafumba
+9,09,Southern,913,0913,Zimba,91309,091309,Simwatachela
+9,09,Southern,913,0913,Zimba,91310,091310,Zimba
+10,10,Western,1001,1001,Kalabo,100101,100101,"Kalabo Central"
+10,10,Western,1001,1001,Kalabo,100102,100102,Kaluwe
+10,10,Western,1001,1001,Kalabo,100103,100103,Kuuli
+10,10,Western,1001,1001,Kalabo,100104,100104,Libonda
+10,10,Western,1001,1001,Kalabo,100105,100105,Lubuta
+10,10,Western,1001,1001,Kalabo,100106,100106,Lueti
+10,10,Western,1001,1001,Kalabo,100107,100107,Mapungu
+10,10,Western,1001,1001,Kalabo,100108,100108,Ndoka
+10,10,Western,1001,1001,Kalabo,100109,100109,Ng'uma
+10,10,Western,1001,1001,Kalabo,100110,100110,Sihole
+10,10,Western,1001,1001,Kalabo,100111,100111,"Sikongo A"
+10,10,Western,1001,1001,Kalabo,100112,100112,"Sikongo B"
+10,10,Western,1001,1001,Kalabo,100113,100113,Sishekanu
+10,10,Western,1001,1001,Kalabo,100114,100114,Yuka
+10,10,Western,1002,1002,Kaoma,100201,100201,Chitwa
+10,10,Western,1002,1002,Kaoma,100202,100202,"Kaoma Central"
+10,10,Western,1002,1002,Kaoma,100203,100203,Mangango
+10,10,Western,1003,1003,Limulunga,100301,100301,Limulunga
+10,10,Western,1003,1003,Limulunga,100302,100302,Nangula
+10,10,Western,1003,1003,Limulunga,100303,100303,Ndanda
+10,10,Western,1003,1003,Limulunga,100304,100304,Sitoya
+10,10,Western,1003,1003,Limulunga,100305,100305,Ushaa
+10,10,Western,1004,1004,Luampa,100401,100401,Luampa
+10,10,Western,1004,1004,Luampa,100402,100402,Mbanyutu
+10,10,Western,1004,1004,Luampa,100403,100403,Winda
+10,10,Western,1005,1005,Lukulu,100501,100501,Kamilende
+10,10,Western,1005,1005,Lukulu,100502,100502,"Lukulu Central"
+10,10,Western,1005,1005,Lukulu,100503,100503,Mbanga
+10,10,Western,1005,1005,Lukulu,100504,100504,Mulongo
+10,10,Western,1005,1005,Lukulu,100505,100505,Mwito
+10,10,Western,1006,1006,Mitete,100601,100601,Lupui
+10,10,Western,1006,1006,Mitete,100602,100602,Muyondoti
+10,10,Western,1006,1006,Mitete,100603,100603,Namboma
+10,10,Western,1007,1007,Mongu,100701,100701,Kama
+10,10,Western,1007,1007,Mongu,100702,100702,Litawa
+10,10,Western,1007,1007,Mongu,100703,100703,Luandui
+10,10,Western,1007,1007,Mongu,100704,100704,"Luatembo (Mongu)"
+10,10,Western,1007,1007,Mongu,100705,100705,Lukweta
+10,10,Western,1007,1007,Mongu,100706,100706,"Mongu Central"
+10,10,Western,1007,1007,Mongu,100707,100707,Namushakende
+10,10,Western,1007,1007,Mongu,100708,100708,Siwito
+10,10,Western,1007,1007,Mongu,100709,100709,Tungi
+10,10,Western,1008,1008,Mulobezi,100801,100801,Bwina
+10,10,Western,1008,1008,Mulobezi,100802,100802,Machile
+10,10,Western,1008,1008,Mulobezi,100803,100803,Mulobezi
+10,10,Western,1008,1008,Mulobezi,100804,100804,Nawinda
+10,10,Western,1008,1008,Mulobezi,100805,100805,Sichili
+10,10,Western,1009,1009,Mwandi,100901,100901,Magumwi
+10,10,Western,1009,1009,Mwandi,100902,100902,Masese
+10,10,Western,1009,1009,Mwandi,100903,100903,Mushukula
+10,10,Western,1009,1009,Mwandi,100904,100904,Mwandi
+10,10,Western,1009,1009,Mwandi,100905,100905,Sankolonga
+10,10,Western,1010,1010,Nalolo,101001,101001,Kataba
+10,10,Western,1010,1010,Nalolo,101002,101002,"Kaunga Lueti"
+10,10,Western,1010,1010,Nalolo,101003,101003,Maombe
+10,10,Western,1010,1010,Nalolo,101004,101004,Mitwi
+10,10,Western,1010,1010,Nalolo,101005,101005,Muoyo
+10,10,Western,1010,1010,Nalolo,101006,101006,Mwandi
+10,10,Western,1010,1010,Nalolo,101007,101007,"Nalolo Central"
+10,10,Western,1010,1010,Nalolo,101008,101008,Nambwale
+10,10,Western,1010,1010,Nalolo,101009,101009,Nanjucha
+10,10,Western,1010,1010,Nalolo,101010,101010,Sinungu
+10,10,Western,1011,1011,Nkeyema,101101,101101,Lombelombe
+10,10,Western,1011,1011,Nkeyema,101102,101102,Munkuye
+10,10,Western,1011,1011,Nkeyema,101103,101103,Shimano
+10,10,Western,1012,1012,Senanga,101201,101201,"Lui Mwemba"
+10,10,Western,1012,1012,Senanga,101202,101202,"Lui Wanyau"
+10,10,Western,1012,1012,Senanga,101203,101203,Lumbe
+10,10,Western,1012,1012,Senanga,101204,101204,Mataa
+10,10,Western,1012,1012,Senanga,101205,101205,Mumbula
+10,10,Western,1012,1012,Senanga,101206,101206,Mutwa
+10,10,Western,1012,1012,Senanga,101207,101207,Namukokoba
+10,10,Western,1012,1012,Senanga,101208,101208,Nande
+10,10,Western,1012,1012,Senanga,101209,101209,"Senanga Central"
+10,10,Western,1012,1012,Senanga,101210,101210,Sibukali
+10,10,Western,1013,1013,Sesheke,101301,101301,Imusho
+10,10,Western,1013,1013,Sesheke,101302,101302,Kalobolelwa
+10,10,Western,1013,1013,Sesheke,101303,101303,Luampungu
+10,10,Western,1013,1013,Sesheke,101304,101304,"Lusu East"
+10,10,Western,1013,1013,Sesheke,101305,101305,"Lusu West"
+10,10,Western,1013,1013,Sesheke,101306,101306,Maondo
+10,10,Western,1013,1013,Sesheke,101307,101307,Mazaba
+10,10,Western,1013,1013,Sesheke,101308,101308,Mutwa
+10,10,Western,1013,1013,Sesheke,101309,101309,"Sesheke Central"
+10,10,Western,1013,1013,Sesheke,101310,101310,Silumbu
+10,10,Western,1014,1014,Shangombo,101401,101401,Beshe
+10,10,Western,1014,1014,Shangombo,101402,101402,"Kaunga Mashi"
+10,10,Western,1014,1014,Shangombo,101403,101403,Lupuka
+10,10,Western,1014,1014,Shangombo,101404,101404,Mambolomoka
+10,10,Western,1014,1014,Shangombo,101405,101405,Matanda
+10,10,Western,1014,1014,Shangombo,101406,101406,Mulapo
+10,10,Western,1014,1014,Shangombo,101407,101407,Namono
+10,10,Western,1014,1014,Shangombo,101408,101408,Natukoma
+10,10,Western,1014,1014,Shangombo,101409,101409,"Shangombo Central"
+10,10,Western,1014,1014,Shangombo,101410,101410,Sipuma
+10,10,Western,1014,1014,Shangombo,101411,101411,Siwelewele
+10,10,Western,1014,1014,Shangombo,101412,101412,"State Ranch"
+10,10,Western,1015,1015,Sikongo,101501,101501,Kaluwe
+10,10,Western,1015,1015,Sikongo,101502,101502,"Kaluwe B"
+10,10,Western,1015,1015,Sikongo,101503,101503,Lueti
+10,10,Western,1015,1015,Sikongo,101504,101504,"Ngombe B"
+10,10,Western,1015,1015,Sikongo,101505,101505,"Sikongo A"
+10,10,Western,1015,1015,Sikongo,101506,101506,"Sikongo B"
+10,10,Western,1016,1016,Sioma,101601,101601,Kaanja
+10,10,Western,1016,1016,Sioma,101602,101602,Kalonga
+10,10,Western,1016,1016,Sioma,101603,101603,Kalongola
+10,10,Western,1016,1016,Sioma,101604,101604,"Kaunga Mashi"
+10,10,Western,1016,1016,Sioma,101605,101605,Mulele
+10,10,Western,1016,1016,Sioma,101606,101606,Mutomena
+10,10,Western,1016,1016,Sioma,101607,101607,Nalwashi
+10,10,Western,1016,1016,Sioma,101608,101608,Nangweshi
+10,10,Western,1016,1016,Sioma,101609,101609,Siloana
+10,10,Western,1016,1016,Sioma,101610,101610,Sinjembela
+10,10,Western,1016,1016,Sioma,101611,101611,"Sioma East"
+10,10,Western,1016,1016,Sioma,101612,101612,"Sioma West"

@@ -1,0 +1,18 @@
+{
+  "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTI5ODI4NSwiaWF0IjoxNzk1MjExODg1LCJqdGkiOiI5OTdmNGFmNWVhOTg0YzVkYTcwNDM5MmZmMDRkYTQxYSIsInVzZXJfaWQiOiIxIn0.nIeTk0Q5IjwefXrWllIkO9AhDx9NnFvkosGWR3GtaB8",
+  "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1MjE1NDg1LCJpYXQiOjE3OTUyMTE4ODUsImp0aSI6IjlhM2YxMTdlMjkzNTQ4NzJhNmZmMWNkMjhlZWFmZDlhIiwidXNlcl9pZCI6IjEifQ.YijL_ZXp0uUH56QZxs6J0Im-JqRFHzcMJwqu1NnJo5s",
+  "user": {
+    "id": 1,
+    "username": "camp.officer",
+    "first_name": "Demo",
+    "last_name": "Officer",
+    "full_name": "Demo Officer",
+    "email": "camp.officer@example.test",
+    "is_staff": false,
+    "is_superuser": false
+  }
+}
+
+{
+  "csrfToken": "llCI0Mr4r7y1odCOK2ifgAo6IYprIPEVVJ9OaKGig81ibQFCwP48UN1XUQjuQWsW"
+}
