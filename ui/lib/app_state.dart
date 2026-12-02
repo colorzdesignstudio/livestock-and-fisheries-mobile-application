@@ -180,6 +180,12 @@ class FFAppState extends ChangeNotifier {
     await _safeInitAsync(() async {
       _vetCamps = await secureStorage.getStringList('ff_vetCamps') ?? _vetCamps;
     });
+    await _safeInitAsync(() async {
+      _sound = await secureStorage.getBool('ff_sound') ?? _sound;
+    });
+    await _safeInitAsync(() async {
+      _autoSync = await secureStorage.getBool('ff_autoSync') ?? _autoSync;
+    });
   }
 
   void update(VoidCallback callback) {
@@ -1056,6 +1062,34 @@ class FFAppState extends ChangeNotifier {
 
   void insertAtIndexInFarms(int index, dynamic value) {
     farms.insert(index, value);
+  }
+
+  bool _sound = false;
+  bool get sound => _sound;
+  set sound(bool value) {
+    _sound = value;
+    secureStorage.setBool('ff_sound', value);
+  }
+
+  void deleteSound({bool resetState = false}) {
+    if (resetState) {
+      _sound = false;
+    }
+    secureStorage.delete(key: 'ff_sound');
+  }
+
+  bool _autoSync = false;
+  bool get autoSync => _autoSync;
+  set autoSync(bool value) {
+    _autoSync = value;
+    secureStorage.setBool('ff_autoSync', value);
+  }
+
+  void deleteAutoSync({bool resetState = false}) {
+    if (resetState) {
+      _autoSync = false;
+    }
+    secureStorage.delete(key: 'ff_autoSync');
   }
 }
 

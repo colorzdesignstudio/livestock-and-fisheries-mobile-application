@@ -199,7 +199,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                                           color: FlutterFlowTheme
                                                                   .of(context)
                                                               .primaryText,
-                                                          fontSize: 14.5,
+                                                          fontSize: 15.0,
                                                           letterSpacing: 0.4,
                                                           fontWeight:
                                                               FontWeight.bold,
@@ -222,7 +222,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                           fontFamily: 'Helvetica Display Now',
                                           color: FlutterFlowTheme.of(context)
                                               .secondaryText,
-                                          fontSize: 12.5,
+                                          fontSize: 13.0,
                                           letterSpacing: 0.4,
                                           fontWeight: FontWeight.normal,
                                           lineHeight: 1.6,
@@ -313,7 +313,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                                   color: FlutterFlowTheme.of(
                                                           context)
                                                       .primaryText,
-                                                  fontSize: 14.5,
+                                                  fontSize: 15.0,
                                                   letterSpacing: 0.4,
                                                   fontWeight: FontWeight.bold,
                                                 ),
@@ -333,7 +333,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                         fontFamily: 'Helvetica Display Now',
                                         color: FlutterFlowTheme.of(context)
                                             .secondaryText,
-                                        fontSize: 12.5,
+                                        fontSize: 13.0,
                                         letterSpacing: 0.4,
                                         fontWeight: FontWeight.normal,
                                         lineHeight: 1.6,
@@ -442,7 +442,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                                     color: FlutterFlowTheme.of(
                                                             context)
                                                         .primaryText,
-                                                    fontSize: 14.5,
+                                                    fontSize: 15.0,
                                                     letterSpacing: 0.4,
                                                     fontWeight: FontWeight.bold,
                                                     lineHeight: 1.5,
@@ -464,7 +464,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                         fontFamily: 'Helvetica Display Now',
                                         color: FlutterFlowTheme.of(context)
                                             .secondaryText,
-                                        fontSize: 12.5,
+                                        fontSize: 13.0,
                                         letterSpacing: 0.4,
                                         fontWeight: FontWeight.normal,
                                         lineHeight: 1.6,
@@ -553,7 +553,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                                   color: FlutterFlowTheme.of(
                                                           context)
                                                       .primaryText,
-                                                  fontSize: 14.5,
+                                                  fontSize: 15.0,
                                                   letterSpacing: 0.4,
                                                   fontWeight: FontWeight.bold,
                                                 ),
@@ -573,7 +573,7 @@ class _MainMenuWidgetState extends State<MainMenuWidget>
                                         fontFamily: 'Helvetica Display Now',
                                         color: FlutterFlowTheme.of(context)
                                             .secondaryText,
-                                        fontSize: 12.5,
+                                        fontSize: 13.0,
                                         letterSpacing: 0.4,
                                         fontWeight: FontWeight.normal,
                                         lineHeight: 1.6,

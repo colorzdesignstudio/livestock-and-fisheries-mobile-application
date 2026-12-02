@@ -157,7 +157,7 @@ class _MapsWidgetState extends State<MapsWidget> with TickerProviderStateMixin {
     )..addListener(() => safeSetState(() {}));
 
     _model.latitudeTextController ??=
-        TextEditingController(text: _model.latitude.toString());
+        TextEditingController(text: FFAppState().latitude);
     _model.latitudeFocusNode ??= FocusNode();
     _model.latitudeFocusNode!.addListener(
       () async {
@@ -166,7 +166,7 @@ class _MapsWidgetState extends State<MapsWidget> with TickerProviderStateMixin {
       },
     );
     _model.longitudeTextController ??=
-        TextEditingController(text: _model.longitude.toString());
+        TextEditingController(text: FFAppState().longitude);
     _model.longitudeFocusNode ??= FocusNode();
     _model.longitudeFocusNode!.addListener(
       () async {
@@ -383,6 +383,7 @@ class _MapsWidgetState extends State<MapsWidget> with TickerProviderStateMixin {
           top: true,
           child: Container(
             width: MediaQuery.sizeOf(context).width,
+            height: MediaQuery.sizeOf(context).height,
             child: Stack(
               children: [
                 Column(
@@ -569,7 +570,7 @@ class _MapsWidgetState extends State<MapsWidget> with TickerProviderStateMixin {
                                                     apiKey:
                                                         'pk.eyJ1IjoiY29sb3J6MTIzIiwiYSI6ImNtM3k1a3NndjFqcHYyanM5bzk5dDB3NnkifQ.yq5pXsnOneMNIqse800SvA',
                                                     style: mapbox
-                                                        .MapBoxStyle.Outdoors,
+                                                        .MapBoxStyle.Streets,
                                                     width: double.infinity,
                                                     height: double.infinity,
                                                     fit: BoxFit.cover,

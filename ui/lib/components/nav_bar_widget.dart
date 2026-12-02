@@ -52,9 +52,9 @@ class _NavBarWidgetState extends State<NavBarWidget>
           RotateEffect(
             curve: Curves.easeInOut,
             delay: 0.0.ms,
-            duration: 1500.0.ms,
+            duration: 2400.0.ms,
             begin: 0.0,
-            end: 2.5,
+            end: 4.5,
           ),
         ],
       ),
@@ -318,9 +318,9 @@ class _NavBarWidgetState extends State<NavBarWidget>
                                             );
 
                                             FFAppState().synced = FarmersGroup
-                                                .getFarmersCall
-                                                .count(
-                                              (_model.getFarmers?.jsonBody ??
+                                                .addFarmersBULKCall
+                                                .created(
+                                              (_model.apiAddFarmers?.jsonBody ??
                                                   ''),
                                             )!;
                                             FFAppState().lastSyncTime =
@@ -328,6 +328,15 @@ class _NavBarWidgetState extends State<NavBarWidget>
                                             FFAppState().unsynced = FFAppState()
                                                 .unsyncedJSON
                                                 .length;
+                                            FFAppState().farmers =
+                                                FarmersGroup.getFarmersCall
+                                                    .resultsData(
+                                                      (_model.getFarmers
+                                                              ?.jsonBody ??
+                                                          ''),
+                                                    )!
+                                                    .toList()
+                                                    .cast<dynamic>();
                                             safeSetState(() {});
                                             ScaffoldMessenger.of(context)
                                                 .clearSnackBars();

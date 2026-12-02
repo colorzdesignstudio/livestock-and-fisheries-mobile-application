@@ -9,15 +9,33 @@ class FarmerProfileModel
     extends FlutterFlowModel<_implementation.FarmerProfileWidget> {
   ///  Local state fields for this page.
 
-  dynamic farmerInformation;
+  String? firstName;
+
+  String? middleName;
+
+  String? surname;
+
+  String? nrc;
 
   String? phone;
+
+  String? houseHoldName;
+
+  String? email;
+
+  String? gender;
+
+  String? farmerType;
+
+  String? village;
+
+  String? farmerGroup;
 
   ///  State fields for stateful widgets in this page.
 
   final formKey = GlobalKey<FormState>();
-  // Stores action output result for [Backend Call - API (Get Farmers UID)] action in farmerProfile widget.
-  ApiCallResponse? apiResult1j5;
+  // Stores action output result for [Backend Call - API (Edit Farmer)] action in IconButton widget.
+  ApiCallResponse? editFarmer;
   // State field(s) for newFarmerFirstName widget.
   FocusNode? newFarmerFirstNameFocusNode;
   TextEditingController? newFarmerFirstNameTextController;

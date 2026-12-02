@@ -96,7 +96,8 @@ class _RecentGeoReportsWidgetState extends State<RecentGeoReportsWidget> {
               style: FlutterFlowTheme.of(context).labelSmall.override(
                     fontFamily: 'Helvetica Display Now',
                     color: FlutterFlowTheme.of(context).secondaryText,
-                    letterSpacing: 0.0,
+                    fontSize: 13.0,
+                    letterSpacing: 0.4,
                   ),
             ),
             Expanded(

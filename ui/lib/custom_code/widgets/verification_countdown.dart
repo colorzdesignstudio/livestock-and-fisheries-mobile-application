@@ -141,8 +141,8 @@ class _VerificationCountdownState extends State<VerificationCountdown> {
         isDarkMode ? const Color(0xFFFFFFFF) : const Color(0xFF090808);
 
     return SizedBox(
-      width: widget.width ?? 220,
-      height: widget.height ?? 220,
+      width: widget.width ?? 200,
+      height: widget.height ?? 200,
       child: Center(
         child: AspectRatio(
           aspectRatio: 1,
@@ -155,18 +155,26 @@ class _VerificationCountdownState extends State<VerificationCountdown> {
                   progress: progress,
                 ),
               ),
-              Transform.translate(
-                offset: const Offset(0, -3),
+              Center(
                 child: Text(
                   time,
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontFamily: 'Digital 7',
-                    fontSize: 24,
+                    fontSize: 28,
                     height: 1.0,
                     fontWeight: FontWeight.normal,
                     color: timerColor,
                     letterSpacing: 2.0,
+                  ),
+                  strutStyle: const StrutStyle(
+                    fontSize: 28,
+                    height: 1.0,
+                    forceStrutHeight: true,
+                  ),
+                  textHeightBehavior: const TextHeightBehavior(
+                    applyHeightToFirstAscent: false,
+                    applyHeightToLastDescent: false,
                   ),
                 ),
               ),

@@ -74,7 +74,7 @@ class FarmerRegistrationPageModel
 
   int? vetCampID;
 
-  int? wardID = 123;
+  int? wardID;
 
   int? agriBlockID;
 

@@ -58,9 +58,9 @@ class _NoDataWidgetState extends State<NoDataWidget> {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Lottie.asset(
-                          'assets/jsons/Animation_-_exclamation.json',
-                          width: 100.0,
-                          height: 100.0,
+                          'assets/jsons/Error_Lottie.json',
+                          width: 190.0,
+                          height: 190.0,
                           fit: BoxFit.contain,
                           reverse: true,
                           animate: true,

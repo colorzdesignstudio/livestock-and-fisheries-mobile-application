@@ -12,3 +12,4 @@ export '/custom_code/functions/json_list_to_string.dart';
 export '/custom_code/functions/format_relative_date_time.dart';
 export '/custom_code/functions/json_list_to_json.dart';
 export '/custom_code/functions/build_farm_json.dart';
+export '/custom_code/functions/get_farmer_by_uuid.dart';

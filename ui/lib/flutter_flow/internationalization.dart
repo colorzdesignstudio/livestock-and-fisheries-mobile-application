@@ -296,55 +296,20 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
   },
   // Settings
   {
-    'k9p4o7mq': {
-      'en': 'General',
-      'es': 'General',
-      'fr': 'Général',
+    'mdehaqs5': {
+      'en': 'Account',
+      'es': '',
+      'fr': '',
     },
-    'huf27lxh': {
-      'en': 'Edit Profile',
-      'es': 'Editar perfil',
-      'fr': 'Editer le profil',
-    },
-    'ds506agm': {
-      'en': 'Change Password',
-      'es': 'Cambiar la contraseña',
-      'fr': 'Changer le mot de passe',
-    },
-    '9b6hsp48': {
-      'en': 'Notifications',
-      'es': 'Notificaciones',
-      'fr': 'Notifications',
-    },
-    '5981i303': {
-      'en': 'Security',
-      'es': 'Seguridad',
-      'fr': 'Sécurité',
-    },
-    'cow5ksut': {
+    'hg6nghxp': {
       'en': 'Preferences',
-      'es': 'Preferencias',
-      'fr': 'Préférences',
+      'es': '',
+      'fr': '',
     },
-    'ivdshgsr': {
-      'en': 'Legal and Policies',
-      'es': 'Legales y Políticas',
-      'fr': 'Mentions légales et politiques',
-    },
-    '33gpjjpl': {
-      'en': 'Help & Support',
-      'es': 'Servicio de asistencia',
-      'fr': 'Support d\'aide',
-    },
-    '4k922abp': {
+    'd5fyejxr': {
       'en': 'Logout',
-      'es': 'Cerrar sesión',
-      'fr': 'Se déconnecter',
-    },
-    'ihvwbj05': {
-      'en': 'Livestock and Farmers System Version 1.0.12',
-      'es': 'Foodcort Versión 1.0.12 Compilación 24',
-      'fr': 'Foodcort version 1.0.12 version 24',
+      'es': '',
+      'fr': '',
     },
     'vrt6zonq': {
       'en': 'Settings',
@@ -476,6 +441,16 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'es': '',
       'fr': '',
     },
+    'px1l3sw9': {
+      'en': 'Farmer found',
+      'es': '',
+      'fr': '',
+    },
+    '2x38soo1': {
+      'en': 'No Farmer found',
+      'es': '',
+      'fr': '',
+    },
     'gr7nj7z8': {
       'en': 'NRC Number',
       'es': '',
@@ -498,16 +473,6 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
     },
     'xtpk04ku': {
       'en': 'Search by Phone',
-      'es': '',
-      'fr': '',
-    },
-    'px1l3sw9': {
-      'en': 'Farmer found',
-      'es': '',
-      'fr': '',
-    },
-    '2x38soo1': {
-      'en': 'No Farmer found',
       'es': '',
       'fr': '',
     },
@@ -563,7 +528,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'jd7jhjl8': {
-      'en': 'Household head name *',
+      'en': 'Household Head Name *',
       'es': '',
       'fr': '',
     },
@@ -969,7 +934,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'onp4tj8u': {
-      'en': 'First name',
+      'en': 'First Name',
       'es': '',
       'fr': '',
     },
@@ -979,7 +944,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'dgz28l2j': {
-      'en': 'Middle name',
+      'en': 'Middle Name',
       'es': '',
       'fr': '',
     },
@@ -999,7 +964,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'mb55ra72': {
-      'en': 'NRC number',
+      'en': 'NRC Number',
       'es': '',
       'fr': '',
     },
@@ -1009,7 +974,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'hrgi10y9': {
-      'en': 'Phone number',
+      'en': 'Phone Number',
       'es': '',
       'fr': '',
     },
@@ -1019,7 +984,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'qwpg2zc9': {
-      'en': 'Household head name',
+      'en': 'Household Head Name',
       'es': '',
       'fr': '',
     },
@@ -1069,7 +1034,7 @@ final kTranslationsMap = <Map<String, Map<String, String>>>[
       'fr': '',
     },
     'je574qrr': {
-      'en': 'Farmer group/cooperative',
+      'en': 'Farmer Group/Cooperative',
       'es': '',
       'fr': '',
     },

@@ -11,7 +11,7 @@ class MapsModel extends FlutterFlowModel<_implementation.MapsWidget> {
 
   double? longitude;
 
-  bool search = true;
+  bool search = false;
 
   String? currentLocation;
 

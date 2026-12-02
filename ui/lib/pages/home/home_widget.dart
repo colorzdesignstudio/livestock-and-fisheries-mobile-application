@@ -99,7 +99,8 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
             }
           }),
           Future(() async {
-            if (FFAppState().pendingPush.isNotEmpty) {
+            if ((FFAppState().pendingPush.isNotEmpty) &&
+                FFAppState().autoSync) {
               _model.generateBatchIDLoad = await actions.generateBatchID();
               _model.generateDeviceIDLoad = await actions.getOrCreateDeviceID();
               _model.apiAddFarmersLoad =
@@ -140,11 +141,17 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
                   jwt: currentAuthenticationToken,
                 );
 
-                FFAppState().synced = FarmersGroup.getFarmersCall.count(
-                  (_model.getFarmersLoad?.jsonBody ?? ''),
+                FFAppState().synced = FarmersGroup.addFarmersBULKCall.created(
+                  (_model.apiAddFarmersLoad?.jsonBody ?? ''),
                 )!;
                 FFAppState().lastSyncTime = getCurrentTimestamp;
                 FFAppState().unsynced = FFAppState().unsyncedJSON.length;
+                FFAppState().farmers = FarmersGroup.getFarmersCall
+                    .resultsData(
+                      (_model.getFarmersLoad?.jsonBody ?? ''),
+                    )!
+                    .toList()
+                    .cast<dynamic>();
                 safeSetState(() {});
                 ScaffoldMessenger.of(context).clearSnackBars();
                 ScaffoldMessenger.of(context).showSnackBar(
@@ -212,8 +219,9 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
   void dispose() {
     // On page dispose action.
     () async {
-      while (
-          FFAppState().isConnected && (FFAppState().pendingPush.length > 0)) {
+      while (FFAppState().isConnected &&
+          (FFAppState().pendingPush.length > 0) &&
+          FFAppState().autoSync) {
         _model.generateBatchID = await actions.generateBatchID();
         _model.generateDeviceID = await actions.getOrCreateDeviceID();
         _model.apiAddFarmers = await FarmersGroup.addFarmersBULKCall.call(
@@ -253,11 +261,17 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
             jwt: currentAuthenticationToken,
           );
 
-          FFAppState().synced = FarmersGroup.getFarmersCall.count(
-            (_model.getFarmers?.jsonBody ?? ''),
+          FFAppState().synced = FarmersGroup.addFarmersBULKCall.created(
+            (_model.apiAddFarmers?.jsonBody ?? ''),
           )!;
           FFAppState().lastSyncTime = getCurrentTimestamp;
           FFAppState().unsynced = FFAppState().unsyncedJSON.length;
+          FFAppState().farmers = FarmersGroup.getFarmersCall
+              .resultsData(
+                (_model.getFarmers?.jsonBody ?? ''),
+              )!
+              .toList()
+              .cast<dynamic>();
           safeSetState(() {});
           ScaffoldMessenger.of(context).clearSnackBars();
           ScaffoldMessenger.of(context).showSnackBar(
@@ -1097,7 +1111,7 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
                                     children: [
                                       Padding(
                                         padding: EdgeInsetsDirectional.fromSTEB(
-                                            0.0, 6.0, 0.0, 6.0),
+                                            24.0, 6.0, 24.0, 6.0),
                                         child: Row(
                                           mainAxisSize: MainAxisSize.max,
                                           mainAxisAlignment:
@@ -1136,18 +1150,25 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
                                               ),
                                             ),
                                             Expanded(
-                                              child: Row(
-                                                mainAxisSize: MainAxisSize.max,
-                                                children: [
-                                                  Icon(
-                                                    FFIcons.kclock,
-                                                    color: FlutterFlowTheme.of(
-                                                            context)
-                                                        .accent1,
-                                                    size: 15.0,
-                                                  ),
-                                                  Expanded(
-                                                    child: RichText(
+                                              child: Align(
+                                                alignment: AlignmentDirectional(
+                                                    1.0, 0.0),
+                                                child: Row(
+                                                  mainAxisSize:
+                                                      MainAxisSize.max,
+                                                  mainAxisAlignment:
+                                                      (FFMainAxisAlignment.end)
+                                                          .flutterValue,
+                                                  children: [
+                                                    Icon(
+                                                      FFIcons.kclock,
+                                                      color:
+                                                          FlutterFlowTheme.of(
+                                                                  context)
+                                                              .accent1,
+                                                      size: 14.0,
+                                                    ),
+                                                    RichText(
                                                       textScaler:
                                                           MediaQuery.of(context)
                                                               .textScaler,
@@ -1195,14 +1216,12 @@ class _HomeWidgetState extends State<HomeWidget> with TickerProviderStateMixin {
                                                       textAlign:
                                                           TextAlign.start,
                                                     ),
-                                                  ),
-                                                ].divide(SizedBox(width: 5.0)),
+                                                  ].divide(
+                                                      SizedBox(width: 5.0)),
+                                                ),
                                               ),
                                             ),
-                                          ]
-                                              .divide(SizedBox(width: 12.0))
-                                              .addToStart(SizedBox(width: 24.0))
-                                              .addToEnd(SizedBox(width: 24.0)),
+                                          ],
                                         ),
                                       ),
                                       Divider(

@@ -501,10 +501,11 @@ class _FarmerRegistrationPageWidgetState
                                   ].divide(SizedBox(height: 6.0)),
                                 ),
                               ),
-                              if (!FFAppState().isConnected)
+                              if (!FFAppState().isConnected &&
+                                  !_model.lookupTried!)
                                 Padding(
                                   padding: EdgeInsetsDirectional.fromSTEB(
-                                      0.0, 6.0, 0.0, 8.0),
+                                      0.0, 6.0, 0.0, 6.0),
                                   child: Container(
                                     decoration: BoxDecoration(
                                       color:
@@ -559,76 +560,386 @@ class _FarmerRegistrationPageWidgetState
                                     ),
                                   ),
                                 ),
-                              if (!_model.registrationOpen!)
-                                TextFormField(
-                                  controller: _model.lookupNrcTextController,
-                                  focusNode: _model.lookupNrcFocusNode,
-                                  textCapitalization: TextCapitalization.none,
-                                  obscureText: false,
-                                  decoration: InputDecoration(
-                                    labelText:
-                                        FFLocalizations.of(context).getText(
-                                      'gr7nj7z8' /* NRC Number */,
+                              if (_model.farmerFound)
+                                Padding(
+                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                      0.0, 6.0, 0.0, 6.0),
+                                  child: Container(
+                                    decoration: BoxDecoration(
+                                      color: _model.outcome == 'phone_mismatch'
+                                          ? FlutterFlowTheme.of(context).red3
+                                          : FlutterFlowTheme.of(context).green3,
+                                      borderRadius: BorderRadius.circular(10.0),
+                                      border: Border.all(
+                                        color:
+                                            _model.outcome == 'phone_mismatch'
+                                                ? Color(0xFFE42727)
+                                                : FlutterFlowTheme.of(context)
+                                                    .primary,
+                                        width: 1.0,
+                                      ),
                                     ),
-                                    labelStyle: FlutterFlowTheme.of(context)
+                                    child: Padding(
+                                      padding: EdgeInsets.all(14.0),
+                                      child: Column(
+                                        mainAxisSize: MainAxisSize.max,
+                                        mainAxisAlignment:
+                                            (FFMainAxisAlignment.start)
+                                                .flutterValue,
+                                        crossAxisAlignment:
+                                            (FFCrossAxisAlignment.center)
+                                                .flutterValue,
+                                        textBaseline: TextBaseline.alphabetic,
+                                        children: [
+                                          Row(
+                                            mainAxisSize: MainAxisSize.max,
+                                            mainAxisAlignment:
+                                                (FFMainAxisAlignment.start)
+                                                    .flutterValue,
+                                            crossAxisAlignment:
+                                                (FFCrossAxisAlignment.center)
+                                                    .flutterValue,
+                                            textBaseline:
+                                                TextBaseline.alphabetic,
+                                            children: [
+                                              Icon(
+                                                Icons.check_circle,
+                                                color: _model.outcome ==
+                                                        'phone_mismatch'
+                                                    ? Color(0xFFE42727)
+                                                    : FlutterFlowTheme.of(
+                                                            context)
+                                                        .primary,
+                                                size: 15.0,
+                                              ),
+                                              Text(
+                                                FFLocalizations.of(context)
+                                                    .getText(
+                                                  'px1l3sw9' /* Farmer found */,
+                                                ),
+                                                style:
+                                                    FlutterFlowTheme.of(context)
+                                                        .titleMedium
+                                                        .override(
+                                                          fontFamily:
+                                                              'Helvetica Display Now',
+                                                          fontSize: 16.0,
+                                                          letterSpacing: 0.4,
+                                                          fontWeight:
+                                                              FontWeight.bold,
+                                                        ),
+                                              ),
+                                            ].divide(SizedBox(width: 8.0)),
+                                          ),
+                                          Padding(
+                                            padding:
+                                                EdgeInsetsDirectional.fromSTEB(
+                                                    0.0, 0.0, 0.0, 4.0),
+                                            child: Row(
+                                              mainAxisSize: MainAxisSize.max,
+                                              children: [
+                                                Expanded(
+                                                  child: Text(
+                                                    valueOrDefault<String>(
+                                                      () {
+                                                        if ((_model.phoneSearchEnabled ==
+                                                                true) &&
+                                                            (_model.outcome ==
+                                                                'match')) {
+                                                          return 'A saved farmer record matches both the NRC and phone number you entered.';
+                                                        } else if ((_model
+                                                                    .phoneSearchEnabled ==
+                                                                true) &&
+                                                            (_model.outcome ==
+                                                                'phone_mismatch')) {
+                                                          return 'A saved farmer record matches your search. However, the phone number you entered does not match this farmer\'s records.';
+                                                        } else {
+                                                          return 'A saved farmer record matches your search. Search by phone to confirm if the records match.';
+                                                        }
+                                                      }(),
+                                                      'A saved farmer record matches both the NRC and phone number you entered.',
+                                                    ),
+                                                    style: FlutterFlowTheme.of(
+                                                            context)
+                                                        .bodyMedium
+                                                        .override(
+                                                          fontFamily:
+                                                              'Helvetica Display Now',
+                                                          fontSize: 15.0,
+                                                          letterSpacing: 0.4,
+                                                          lineHeight: 1.5,
+                                                        ),
+                                                  ),
+                                                ),
+                                              ],
+                                            ),
+                                          ),
+                                          if (_model.uuid != null &&
+                                              _model.uuid != '')
+                                            Row(
+                                              mainAxisSize: MainAxisSize.max,
+                                              children: [
+                                                FFButtonWidget(
+                                                  onPressed: () async {
+                                                    context.pushNamed(
+                                                      FarmerProfileWidget
+                                                          .routeName,
+                                                      queryParameters: {
+                                                        'farmerInformation':
+                                                            serializeParam(
+                                                          functions
+                                                              .getFarmerByUuid(
+                                                                  _model.uuid!,
+                                                                  FFAppState()
+                                                                      .farmers
+                                                                      .toList()),
+                                                          ParamType.JSON,
+                                                        ),
+                                                      }.withoutNulls,
+                                                      extra: <String, dynamic>{
+                                                        '__transition_info__':
+                                                            TransitionInfo(
+                                                          hasTransition: true,
+                                                          transitionType:
+                                                              PageTransitionType
+                                                                  .rightToLeft,
+                                                          duration: Duration(
+                                                              milliseconds:
+                                                                  500),
+                                                        ),
+                                                      },
+                                                    );
+                                                  },
+                                                  text: valueOrDefault<String>(
+                                                    _model.outcome ==
+                                                            'phone_mismatch'
+                                                        ? 'Fix Record Mismatch'
+                                                        : 'Open Farmer Record',
+                                                    'Open Farmer Record',
+                                                  ),
+                                                  options: FFButtonOptions(
+                                                    height: 45.0,
+                                                    padding:
+                                                        EdgeInsets.all(12.0),
+                                                    iconPadding:
+                                                        EdgeInsets.all(12.0),
+                                                    color: _model.outcome ==
+                                                            'phone_mismatch'
+                                                        ? Color(0xFFE42727)
+                                                        : FlutterFlowTheme.of(
+                                                                context)
+                                                            .primary,
+                                                    textStyle: FlutterFlowTheme
+                                                            .of(context)
+                                                        .labelLarge
+                                                        .override(
+                                                          fontFamily:
+                                                              'Helvetica Display Now',
+                                                          color: FlutterFlowTheme
+                                                                  .of(context)
+                                                              .info,
+                                                          fontSize: 15.0,
+                                                          letterSpacing: 0.4,
+                                                        ),
+                                                    elevation: 3.0,
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                            8.0),
+                                                    hoverColor:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .secondary,
+                                                    hoverTextColor:
+                                                        FlutterFlowTheme.of(
+                                                                context)
+                                                            .white,
+                                                    hoverElevation: 4.0,
+                                                  ),
+                                                ),
+                                              ],
+                                            ),
+                                        ].divide(SizedBox(height: 10.0)),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              if (!_model.farmerFound &&
+                                  _model.lookupTried! &&
+                                  !_model.lookingUp!)
+                                Padding(
+                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                      0.0, 6.0, 0.0, 6.0),
+                                  child: Container(
+                                    decoration: BoxDecoration(
+                                      color: FlutterFlowTheme.of(context)
+                                          .lightGrey2,
+                                      borderRadius: BorderRadius.circular(10.0),
+                                      border: Border.all(
+                                        color:
+                                            FlutterFlowTheme.of(context).grey2,
+                                        width: 1.0,
+                                      ),
+                                    ),
+                                    child: Padding(
+                                      padding: EdgeInsets.all(14.0),
+                                      child: Column(
+                                        mainAxisSize: MainAxisSize.max,
+                                        mainAxisAlignment:
+                                            (FFMainAxisAlignment.start)
+                                                .flutterValue,
+                                        crossAxisAlignment:
+                                            (FFCrossAxisAlignment.center)
+                                                .flutterValue,
+                                        textBaseline: TextBaseline.alphabetic,
+                                        children: [
+                                          Row(
+                                            mainAxisSize: MainAxisSize.max,
+                                            mainAxisAlignment:
+                                                (FFMainAxisAlignment.start)
+                                                    .flutterValue,
+                                            crossAxisAlignment:
+                                                (FFCrossAxisAlignment.center)
+                                                    .flutterValue,
+                                            textBaseline:
+                                                TextBaseline.alphabetic,
+                                            children: [
+                                              Text(
+                                                FFLocalizations.of(context)
+                                                    .getText(
+                                                  '2x38soo1' /* No Farmer found */,
+                                                ),
+                                                style:
+                                                    FlutterFlowTheme.of(context)
+                                                        .titleMedium
+                                                        .override(
+                                                          fontFamily:
+                                                              'Helvetica Display Now',
+                                                          fontSize: 16.0,
+                                                          letterSpacing: 0.4,
+                                                          fontWeight:
+                                                              FontWeight.bold,
+                                                        ),
+                                              ),
+                                            ].divide(SizedBox(width: 8.0)),
+                                          ),
+                                          Padding(
+                                            padding:
+                                                EdgeInsetsDirectional.fromSTEB(
+                                                    0.0, 0.0, 0.0, 4.0),
+                                            child: Row(
+                                              mainAxisSize: MainAxisSize.max,
+                                              children: [
+                                                Expanded(
+                                                  child: Text(
+                                                    _model.lookupMode == 'NRC'
+                                                        ? 'No saved or ZIAMIS record matched this NRC. Search by mobile number before adding a new farmer.'
+                                                        : 'No saved or ZIAMIS record matched this mobile number. You can start a new registration.',
+                                                    style: FlutterFlowTheme.of(
+                                                            context)
+                                                        .bodyMedium
+                                                        .override(
+                                                          fontFamily:
+                                                              'Helvetica Display Now',
+                                                          fontSize: 15.0,
+                                                          letterSpacing: 0.4,
+                                                          lineHeight: 1.5,
+                                                        ),
+                                                  ),
+                                                ),
+                                              ],
+                                            ),
+                                          ),
+                                        ].divide(SizedBox(height: 10.0)),
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              if (!_model.registrationOpen!)
+                                Padding(
+                                  padding: EdgeInsetsDirectional.fromSTEB(
+                                      0.0, 6.0, 0.0, 0.0),
+                                  child: TextFormField(
+                                    controller: _model.lookupNrcTextController,
+                                    focusNode: _model.lookupNrcFocusNode,
+                                    textCapitalization: TextCapitalization.none,
+                                    obscureText: false,
+                                    decoration: InputDecoration(
+                                      labelText:
+                                          FFLocalizations.of(context).getText(
+                                        'gr7nj7z8' /* NRC Number */,
+                                      ),
+                                      labelStyle: FlutterFlowTheme.of(context)
+                                          .bodyMedium
+                                          .override(
+                                            fontFamily: 'Helvetica Display Now',
+                                            fontSize: 15.5,
+                                            letterSpacing: 0.4,
+                                          ),
+                                      hintText:
+                                          FFLocalizations.of(context).getText(
+                                        '12b82kak' /* e.g. 123456/78/1 */,
+                                      ),
+                                      enabledBorder: OutlineInputBorder(
+                                        borderSide: BorderSide(
+                                          color: FlutterFlowTheme.of(context)
+                                              .grey2,
+                                          width: 1.0,
+                                        ),
+                                        borderRadius:
+                                            BorderRadius.circular(10.0),
+                                      ),
+                                      focusedBorder: OutlineInputBorder(
+                                        borderSide: BorderSide(
+                                          color: FlutterFlowTheme.of(context)
+                                              .primary,
+                                          width: 1.0,
+                                        ),
+                                        borderRadius:
+                                            BorderRadius.circular(10.0),
+                                      ),
+                                      errorBorder: OutlineInputBorder(
+                                        borderSide: BorderSide(
+                                          color: Color(0x00000000),
+                                          width: 1.0,
+                                        ),
+                                        borderRadius:
+                                            BorderRadius.circular(10.0),
+                                      ),
+                                      focusedErrorBorder: OutlineInputBorder(
+                                        borderSide: BorderSide(
+                                          color: Color(0x00000000),
+                                          width: 1.0,
+                                        ),
+                                        borderRadius:
+                                            BorderRadius.circular(10.0),
+                                      ),
+                                      filled: true,
+                                      fillColor: FlutterFlowTheme.of(context)
+                                          .lightGrey3,
+                                      contentPadding: EdgeInsets.all(14.0),
+                                      suffixIcon: Icon(
+                                        FFIcons.kcircleCheckFilled,
+                                        color: _model.farmerFound
+                                            ? FlutterFlowTheme.of(context)
+                                                .primary
+                                            : Color(0x01000000),
+                                        size: 16.0,
+                                      ),
+                                    ),
+                                    style: FlutterFlowTheme.of(context)
                                         .bodyMedium
                                         .override(
                                           fontFamily: 'Helvetica Display Now',
                                           fontSize: 15.5,
                                           letterSpacing: 0.4,
                                         ),
-                                    hintText:
-                                        FFLocalizations.of(context).getText(
-                                      '12b82kak' /* e.g. 123456/78/1 */,
-                                    ),
-                                    enabledBorder: OutlineInputBorder(
-                                      borderSide: BorderSide(
-                                        color:
-                                            FlutterFlowTheme.of(context).grey2,
-                                        width: 1.0,
-                                      ),
-                                      borderRadius: BorderRadius.circular(10.0),
-                                    ),
-                                    focusedBorder: OutlineInputBorder(
-                                      borderSide: BorderSide(
-                                        color: FlutterFlowTheme.of(context)
-                                            .primary,
-                                        width: 1.0,
-                                      ),
-                                      borderRadius: BorderRadius.circular(10.0),
-                                    ),
-                                    errorBorder: OutlineInputBorder(
-                                      borderSide: BorderSide(
-                                        color: Color(0x00000000),
-                                        width: 1.0,
-                                      ),
-                                      borderRadius: BorderRadius.circular(10.0),
-                                    ),
-                                    focusedErrorBorder: OutlineInputBorder(
-                                      borderSide: BorderSide(
-                                        color: Color(0x00000000),
-                                        width: 1.0,
-                                      ),
-                                      borderRadius: BorderRadius.circular(10.0),
-                                    ),
-                                    filled: true,
-                                    fillColor:
-                                        FlutterFlowTheme.of(context).lightGrey3,
-                                    contentPadding: EdgeInsets.all(14.0),
+                                    keyboardType:
+                                        (FFKeyboardType.number).flutterValue,
+                                    validator: _model
+                                        .lookupNrcTextControllerValidator
+                                        .asValidator(context),
+                                    inputFormatters: [_model.lookupNrcMask],
                                   ),
-                                  style: FlutterFlowTheme.of(context)
-                                      .bodyMedium
-                                      .override(
-                                        fontFamily: 'Helvetica Display Now',
-                                        fontSize: 15.5,
-                                        letterSpacing: 0.4,
-                                      ),
-                                  keyboardType:
-                                      (FFKeyboardType.number).flutterValue,
-                                  validator: _model
-                                      .lookupNrcTextControllerValidator
-                                      .asValidator(context),
-                                  inputFormatters: [_model.lookupNrcMask],
                                 ),
                               if (_model.phoneSearchEnabled! &&
                                   !_model.registrationOpen!)
@@ -686,6 +997,14 @@ class _FarmerRegistrationPageWidgetState
                                     fillColor:
                                         FlutterFlowTheme.of(context).lightGrey3,
                                     contentPadding: EdgeInsets.all(14.0),
+                                    suffixIcon: Icon(
+                                      FFIcons.kcircleCheckFilled,
+                                      color: _model.farmerFound &&
+                                              (_model.outcome == 'match')
+                                          ? FlutterFlowTheme.of(context).primary
+                                          : Color(0x01000000),
+                                      size: 16.0,
+                                    ),
                                   ),
                                   style: FlutterFlowTheme.of(context)
                                       .bodyMedium
@@ -889,6 +1208,35 @@ class _FarmerRegistrationPageWidgetState
                                           } else {
                                             _model.registrationOpen = true;
                                             safeSetState(() {});
+                                            safeSetState(() {
+                                              _model.newFarmerNrcTextController
+                                                      ?.text =
+                                                  _model.lookupNrcTextController
+                                                      .text;
+                                              _model.newFarmerNrcMask
+                                                  .updateMask(
+                                                newValue: TextEditingValue(
+                                                  text: _model
+                                                      .newFarmerNrcTextController!
+                                                      .text,
+                                                ),
+                                              );
+                                            });
+                                            safeSetState(() {
+                                              _model.newFarmerPhoneTextController
+                                                      ?.text =
+                                                  _model
+                                                      .lookupPhoneTextController
+                                                      .text;
+                                              _model.newFarmerPhoneMask
+                                                  .updateMask(
+                                                newValue: TextEditingValue(
+                                                  text: _model
+                                                      .newFarmerPhoneTextController!
+                                                      .text,
+                                                ),
+                                              );
+                                            });
                                             ScaffoldMessenger.of(context)
                                                 .showSnackBar(
                                               SnackBar(
@@ -970,6 +1318,33 @@ class _FarmerRegistrationPageWidgetState
                                         } else {
                                           _model.registrationOpen = true;
                                           safeSetState(() {});
+                                          safeSetState(() {
+                                            _model.newFarmerNrcTextController
+                                                    ?.text =
+                                                _model.lookupNrcTextController
+                                                    .text;
+                                            _model.newFarmerNrcMask.updateMask(
+                                              newValue: TextEditingValue(
+                                                text: _model
+                                                    .newFarmerNrcTextController!
+                                                    .text,
+                                              ),
+                                            );
+                                          });
+                                          safeSetState(() {
+                                            _model.newFarmerPhoneTextController
+                                                    ?.text =
+                                                _model.lookupPhoneTextController
+                                                    .text;
+                                            _model.newFarmerPhoneMask
+                                                .updateMask(
+                                              newValue: TextEditingValue(
+                                                text: _model
+                                                    .newFarmerPhoneTextController!
+                                                    .text,
+                                              ),
+                                            );
+                                          });
                                           ScaffoldMessenger.of(context)
                                               .showSnackBar(
                                             SnackBar(
@@ -1023,294 +1398,6 @@ class _FarmerRegistrationPageWidgetState
                                     hoverTextColor:
                                         FlutterFlowTheme.of(context).white,
                                     hoverElevation: 4.0,
-                                  ),
-                                ),
-                              if (_model.farmerFound)
-                                Padding(
-                                  padding: EdgeInsetsDirectional.fromSTEB(
-                                      0.0, 6.0, 0.0, 8.0),
-                                  child: Container(
-                                    decoration: BoxDecoration(
-                                      color: _model.outcome == 'phone_mismatch'
-                                          ? FlutterFlowTheme.of(context).red3
-                                          : FlutterFlowTheme.of(context).green3,
-                                      borderRadius: BorderRadius.circular(10.0),
-                                      border: Border.all(
-                                        color:
-                                            _model.outcome == 'phone_mismatch'
-                                                ? Color(0xFFE42727)
-                                                : FlutterFlowTheme.of(context)
-                                                    .primary,
-                                        width: 1.0,
-                                      ),
-                                    ),
-                                    child: Padding(
-                                      padding: EdgeInsets.all(14.0),
-                                      child: Column(
-                                        mainAxisSize: MainAxisSize.max,
-                                        mainAxisAlignment:
-                                            (FFMainAxisAlignment.start)
-                                                .flutterValue,
-                                        crossAxisAlignment:
-                                            (FFCrossAxisAlignment.center)
-                                                .flutterValue,
-                                        textBaseline: TextBaseline.alphabetic,
-                                        children: [
-                                          Row(
-                                            mainAxisSize: MainAxisSize.max,
-                                            mainAxisAlignment:
-                                                (FFMainAxisAlignment.start)
-                                                    .flutterValue,
-                                            crossAxisAlignment:
-                                                (FFCrossAxisAlignment.center)
-                                                    .flutterValue,
-                                            textBaseline:
-                                                TextBaseline.alphabetic,
-                                            children: [
-                                              Icon(
-                                                Icons.check_circle,
-                                                color: _model.outcome ==
-                                                        'phone_mismatch'
-                                                    ? Color(0xFFE42727)
-                                                    : FlutterFlowTheme.of(
-                                                            context)
-                                                        .primary,
-                                                size: 15.0,
-                                              ),
-                                              Text(
-                                                FFLocalizations.of(context)
-                                                    .getText(
-                                                  'px1l3sw9' /* Farmer found */,
-                                                ),
-                                                style:
-                                                    FlutterFlowTheme.of(context)
-                                                        .titleMedium
-                                                        .override(
-                                                          fontFamily:
-                                                              'Helvetica Display Now',
-                                                          fontSize: 16.0,
-                                                          letterSpacing: 0.4,
-                                                          fontWeight:
-                                                              FontWeight.bold,
-                                                        ),
-                                              ),
-                                            ].divide(SizedBox(width: 8.0)),
-                                          ),
-                                          Padding(
-                                            padding:
-                                                EdgeInsetsDirectional.fromSTEB(
-                                                    0.0, 0.0, 0.0, 4.0),
-                                            child: Row(
-                                              mainAxisSize: MainAxisSize.max,
-                                              children: [
-                                                Expanded(
-                                                  child: Text(
-                                                    valueOrDefault<String>(
-                                                      () {
-                                                        if ((_model.phoneSearchEnabled ==
-                                                                true) &&
-                                                            (_model.outcome ==
-                                                                'match')) {
-                                                          return 'A saved farmer record matches both the NRC and phone number you entered.';
-                                                        } else if ((_model
-                                                                    .phoneSearchEnabled ==
-                                                                true) &&
-                                                            (_model.outcome ==
-                                                                'phone_mismatch')) {
-                                                          return 'A saved farmer record matches your search. However, the phone number you entered does not match this farmer\'s records.';
-                                                        } else {
-                                                          return 'A saved farmer record matches your search. Search by phone to confirm if the records match.';
-                                                        }
-                                                      }(),
-                                                      'A saved farmer record matches both the NRC and phone number you entered.',
-                                                    ),
-                                                    style: FlutterFlowTheme.of(
-                                                            context)
-                                                        .bodyMedium
-                                                        .override(
-                                                          fontFamily:
-                                                              'Helvetica Display Now',
-                                                          fontSize: 15.0,
-                                                          letterSpacing: 0.4,
-                                                          lineHeight: 1.5,
-                                                        ),
-                                                  ),
-                                                ),
-                                              ],
-                                            ),
-                                          ),
-                                          if (_model.uuid != null &&
-                                              _model.uuid != '')
-                                            Row(
-                                              mainAxisSize: MainAxisSize.max,
-                                              children: [
-                                                FFButtonWidget(
-                                                  onPressed: () async {
-                                                    context.pushNamed(
-                                                      FarmerProfileWidget
-                                                          .routeName,
-                                                      queryParameters: {
-                                                        'uuid': serializeParam(
-                                                          _model.uuid,
-                                                          ParamType.String,
-                                                        ),
-                                                      }.withoutNulls,
-                                                      extra: <String, dynamic>{
-                                                        '__transition_info__':
-                                                            TransitionInfo(
-                                                          hasTransition: true,
-                                                          transitionType:
-                                                              PageTransitionType
-                                                                  .rightToLeft,
-                                                          duration: Duration(
-                                                              milliseconds:
-                                                                  500),
-                                                        ),
-                                                      },
-                                                    );
-                                                  },
-                                                  text: valueOrDefault<String>(
-                                                    _model.outcome ==
-                                                            'phone_mismatch'
-                                                        ? 'Fix Record Mismatch'
-                                                        : 'Open Farmer Record',
-                                                    'Open Farmer Record',
-                                                  ),
-                                                  options: FFButtonOptions(
-                                                    height: 45.0,
-                                                    padding:
-                                                        EdgeInsets.all(12.0),
-                                                    iconPadding:
-                                                        EdgeInsets.all(12.0),
-                                                    color: _model.outcome ==
-                                                            'phone_mismatch'
-                                                        ? Color(0xFFE42727)
-                                                        : FlutterFlowTheme.of(
-                                                                context)
-                                                            .primary,
-                                                    textStyle: FlutterFlowTheme
-                                                            .of(context)
-                                                        .labelLarge
-                                                        .override(
-                                                          fontFamily:
-                                                              'Helvetica Display Now',
-                                                          color: FlutterFlowTheme
-                                                                  .of(context)
-                                                              .info,
-                                                          fontSize: 15.0,
-                                                          letterSpacing: 0.4,
-                                                        ),
-                                                    elevation: 3.0,
-                                                    borderRadius:
-                                                        BorderRadius.circular(
-                                                            8.0),
-                                                    hoverColor:
-                                                        FlutterFlowTheme.of(
-                                                                context)
-                                                            .secondary,
-                                                    hoverTextColor:
-                                                        FlutterFlowTheme.of(
-                                                                context)
-                                                            .white,
-                                                    hoverElevation: 4.0,
-                                                  ),
-                                                ),
-                                              ],
-                                            ),
-                                        ].divide(SizedBox(height: 10.0)),
-                                      ),
-                                    ),
-                                  ),
-                                ),
-                              if (!_model.farmerFound &&
-                                  _model.lookupTried! &&
-                                  !_model.lookingUp!)
-                                Padding(
-                                  padding: EdgeInsetsDirectional.fromSTEB(
-                                      0.0, 6.0, 0.0, 8.0),
-                                  child: Container(
-                                    decoration: BoxDecoration(
-                                      color: FlutterFlowTheme.of(context)
-                                          .lightGrey2,
-                                      borderRadius: BorderRadius.circular(10.0),
-                                      border: Border.all(
-                                        color:
-                                            FlutterFlowTheme.of(context).grey2,
-                                        width: 1.0,
-                                      ),
-                                    ),
-                                    child: Padding(
-                                      padding: EdgeInsets.all(14.0),
-                                      child: Column(
-                                        mainAxisSize: MainAxisSize.max,
-                                        mainAxisAlignment:
-                                            (FFMainAxisAlignment.start)
-                                                .flutterValue,
-                                        crossAxisAlignment:
-                                            (FFCrossAxisAlignment.center)
-                                                .flutterValue,
-                                        textBaseline: TextBaseline.alphabetic,
-                                        children: [
-                                          Row(
-                                            mainAxisSize: MainAxisSize.max,
-                                            mainAxisAlignment:
-                                                (FFMainAxisAlignment.start)
-                                                    .flutterValue,
-                                            crossAxisAlignment:
-                                                (FFCrossAxisAlignment.center)
-                                                    .flutterValue,
-                                            textBaseline:
-                                                TextBaseline.alphabetic,
-                                            children: [
-                                              Text(
-                                                FFLocalizations.of(context)
-                                                    .getText(
-                                                  '2x38soo1' /* No Farmer found */,
-                                                ),
-                                                style:
-                                                    FlutterFlowTheme.of(context)
-                                                        .titleMedium
-                                                        .override(
-                                                          fontFamily:
-                                                              'Helvetica Display Now',
-                                                          fontSize: 16.0,
-                                                          letterSpacing: 0.4,
-                                                          fontWeight:
-                                                              FontWeight.bold,
-                                                        ),
-                                              ),
-                                            ].divide(SizedBox(width: 8.0)),
-                                          ),
-                                          Padding(
-                                            padding:
-                                                EdgeInsetsDirectional.fromSTEB(
-                                                    0.0, 0.0, 0.0, 4.0),
-                                            child: Row(
-                                              mainAxisSize: MainAxisSize.max,
-                                              children: [
-                                                Expanded(
-                                                  child: Text(
-                                                    _model.lookupMode == 'NRC'
-                                                        ? 'No saved or ZIAMIS record matched this NRC. Search by mobile number before adding a new farmer.'
-                                                        : 'No saved or ZIAMIS record matched this mobile number. You can start a new registration.',
-                                                    style: FlutterFlowTheme.of(
-                                                            context)
-                                                        .bodyMedium
-                                                        .override(
-                                                          fontFamily:
-                                                              'Helvetica Display Now',
-                                                          fontSize: 15.0,
-                                                          letterSpacing: 0.4,
-                                                          lineHeight: 1.5,
-                                                        ),
-                                                  ),
-                                                ),
-                                              ],
-                                            ),
-                                          ),
-                                        ].divide(SizedBox(height: 10.0)),
-                                      ),
-                                    ),
                                   ),
                                 ),
                               if (_model.registrationOpen ?? true)
@@ -1948,13 +2035,13 @@ class _FarmerRegistrationPageWidgetState
                                               focusNode: _model
                                                   .newFarmerHouseholdHeadFocusNode,
                                               textCapitalization:
-                                                  TextCapitalization.sentences,
+                                                  TextCapitalization.words,
                                               obscureText: false,
                                               decoration: InputDecoration(
                                                 labelText:
                                                     FFLocalizations.of(context)
                                                         .getText(
-                                                  'jd7jhjl8' /* Household head name * */,
+                                                  'jd7jhjl8' /* Household Head Name * */,
                                                 ),
                                                 labelStyle: TextStyle(
                                                   fontFamily:
@@ -2055,7 +2142,7 @@ class _FarmerRegistrationPageWidgetState
                                                       text: newValue.text
                                                           .toCapitalization(
                                                               TextCapitalization
-                                                                  .sentences),
+                                                                  .words),
                                                     );
                                                   }),
                                               ],
@@ -2563,6 +2650,8 @@ class _FarmerRegistrationPageWidgetState
                                                   .newFarmerNumberTextController,
                                               focusNode: _model
                                                   .newFarmerNumberFocusNode,
+                                              textCapitalization:
+                                                  TextCapitalization.words,
                                               obscureText: false,
                                               decoration: InputDecoration(
                                                 labelText:
@@ -2644,6 +2733,21 @@ class _FarmerRegistrationPageWidgetState
                                               validator: _model
                                                   .newFarmerNumberTextControllerValidator
                                                   .asValidator(context),
+                                              inputFormatters: [
+                                                if (!isAndroid && !isiOS)
+                                                  TextInputFormatter
+                                                      .withFunction(
+                                                          (oldValue, newValue) {
+                                                    return TextEditingValue(
+                                                      selection:
+                                                          newValue.selection,
+                                                      text: newValue.text
+                                                          .toCapitalization(
+                                                              TextCapitalization
+                                                                  .words),
+                                                    );
+                                                  }),
+                                              ],
                                             ),
                                             TextFormField(
                                               controller: _model
@@ -2664,6 +2768,8 @@ class _FarmerRegistrationPageWidgetState
                                                   });
                                                 },
                                               ),
+                                              textCapitalization:
+                                                  TextCapitalization.words,
                                               obscureText: false,
                                               decoration: InputDecoration(
                                                 labelText:
@@ -2745,6 +2851,21 @@ class _FarmerRegistrationPageWidgetState
                                               validator: _model
                                                   .newFarmerVillageTextControllerValidator
                                                   .asValidator(context),
+                                              inputFormatters: [
+                                                if (!isAndroid && !isiOS)
+                                                  TextInputFormatter
+                                                      .withFunction(
+                                                          (oldValue, newValue) {
+                                                    return TextEditingValue(
+                                                      selection:
+                                                          newValue.selection,
+                                                      text: newValue.text
+                                                          .toCapitalization(
+                                                              TextCapitalization
+                                                                  .words),
+                                                    );
+                                                  }),
+                                              ],
                                             ),
                                             TextFormField(
                                               controller: _model
@@ -2752,7 +2873,7 @@ class _FarmerRegistrationPageWidgetState
                                               focusNode: _model
                                                   .newFarmerGroupFocusNode,
                                               textCapitalization:
-                                                  TextCapitalization.sentences,
+                                                  TextCapitalization.words,
                                               obscureText: false,
                                               decoration: InputDecoration(
                                                 labelText:
@@ -2845,7 +2966,7 @@ class _FarmerRegistrationPageWidgetState
                                                       text: newValue.text
                                                           .toCapitalization(
                                                               TextCapitalization
-                                                                  .sentences),
+                                                                  .words),
                                                     );
                                                   }),
                                               ],
@@ -3726,6 +3847,9 @@ class _FarmerRegistrationPageWidgetState
                                                       .newFarmLocationDescriptionTextController,
                                                   focusNode: _model
                                                       .newFarmLocationDescriptionFocusNode,
+                                                  textCapitalization:
+                                                      TextCapitalization
+                                                          .sentences,
                                                   obscureText: false,
                                                   decoration: InputDecoration(
                                                     labelText:
@@ -3838,6 +3962,22 @@ class _FarmerRegistrationPageWidgetState
                                                   validator: _model
                                                       .newFarmLocationDescriptionTextControllerValidator
                                                       .asValidator(context),
+                                                  inputFormatters: [
+                                                    if (!isAndroid && !isiOS)
+                                                      TextInputFormatter
+                                                          .withFunction(
+                                                              (oldValue,
+                                                                  newValue) {
+                                                        return TextEditingValue(
+                                                          selection: newValue
+                                                              .selection,
+                                                          text: newValue.text
+                                                              .toCapitalization(
+                                                                  TextCapitalization
+                                                                      .sentences),
+                                                        );
+                                                      }),
+                                                  ],
                                                 ),
                                                 Container(
                                                   width: double.infinity,

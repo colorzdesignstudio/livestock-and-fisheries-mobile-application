@@ -3,9 +3,10 @@ import '/components/no_data_widget.dart';
 import '/components/stats_dashboard_widget.dart';
 import '/flutter_flow/ff_builtin_enums.dart';
 import '/flutter_flow/flutter_flow_animations.dart';
-import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/flutter_flow/custom_functions.dart' as functions;
+import '/index.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_animate/flutter_animate.dart';
@@ -380,18 +381,6 @@ class _SyncCentreWidgetState extends State<SyncCentreWidget>
             backgroundColor: FlutterFlowTheme.of(context).primaryText,
             iconTheme: IconThemeData(color: FlutterFlowTheme.of(context).white),
             automaticallyImplyLeading: false,
-            leading: FlutterFlowIconButton(
-              borderRadius: 8.0,
-              buttonSize: 59.1,
-              icon: Icon(
-                Icons.loop,
-                color: FlutterFlowTheme.of(context).info,
-                size: 20.0,
-              ),
-              onPressed: () {
-                print('IconButton pressed ...');
-              },
-            ),
             title: Text(
               FFLocalizations.of(context).getText(
                 'fh0e0onf' /* Sync Centre */,
@@ -931,140 +920,178 @@ class _SyncCentreWidgetState extends State<SyncCentreWidget>
                                                                         MainAxisSize
                                                                             .max,
                                                                     children: [
-                                                                      Row(
-                                                                        mainAxisSize:
-                                                                            MainAxisSize.max,
-                                                                        children: [
-                                                                          Expanded(
-                                                                            child:
-                                                                                Padding(
-                                                                              padding: EdgeInsetsDirectional.fromSTEB(24.0, 0.0, 24.0, 0.0),
-                                                                              child: Column(
-                                                                                mainAxisSize: MainAxisSize.max,
-                                                                                children: [
-                                                                                  Expanded(
-                                                                                    child: Row(
-                                                                                      mainAxisSize: MainAxisSize.max,
-                                                                                      crossAxisAlignment: CrossAxisAlignment.center,
-                                                                                      children: [
-                                                                                        Expanded(
-                                                                                          flex: 10,
-                                                                                          child: Column(
-                                                                                            mainAxisSize: MainAxisSize.max,
-                                                                                            mainAxisAlignment: MainAxisAlignment.center,
-                                                                                            crossAxisAlignment: CrossAxisAlignment.start,
-                                                                                            children: [
-                                                                                              Expanded(
-                                                                                                child: Row(
-                                                                                                  mainAxisSize: MainAxisSize.max,
-                                                                                                  children: [
-                                                                                                    Expanded(
-                                                                                                      flex: 3,
-                                                                                                      child: Row(
-                                                                                                        mainAxisSize: MainAxisSize.max,
-                                                                                                        children: [
-                                                                                                          Expanded(
-                                                                                                            flex: 6,
-                                                                                                            child: Container(
-                                                                                                              width: double.infinity,
-                                                                                                              height: 42.0,
-                                                                                                              decoration: BoxDecoration(
-                                                                                                                color: FlutterFlowTheme.of(context).secondaryBackground,
-                                                                                                              ),
-                                                                                                              child: Column(
-                                                                                                                mainAxisSize: MainAxisSize.max,
-                                                                                                                crossAxisAlignment: CrossAxisAlignment.start,
-                                                                                                                children: [
-                                                                                                                  Expanded(
-                                                                                                                    child: Row(
-                                                                                                                      mainAxisSize: MainAxisSize.max,
-                                                                                                                      children: [
-                                                                                                                        Align(
-                                                                                                                          alignment: AlignmentDirectional(-1.0, 0.0),
-                                                                                                                          child: Text(
-                                                                                                                            '${valueOrDefault<String>(
-                                                                                                                              getJsonField(
-                                                                                                                                topClientsItem,
-                                                                                                                                r'''$.first_name''',
-                                                                                                                              )?.toString(),
-                                                                                                                              'Mweemba',
-                                                                                                                            )} ${valueOrDefault<String>(
-                                                                                                                              getJsonField(
-                                                                                                                                topClientsItem,
-                                                                                                                                r'''$.surname''',
-                                                                                                                              )?.toString(),
-                                                                                                                              'Simuyi',
-                                                                                                                            )}',
-                                                                                                                            textAlign: TextAlign.start,
-                                                                                                                            maxLines: 1,
-                                                                                                                            style: FlutterFlowTheme.of(context).bodySmall.override(
-                                                                                                                                  fontFamily: 'Helvetica Display Now',
-                                                                                                                                  color: FlutterFlowTheme.of(context).primaryText,
-                                                                                                                                  fontSize: 17.0,
-                                                                                                                                  letterSpacing: 0.4,
-                                                                                                                                  fontWeight: FontWeight.bold,
-                                                                                                                                ),
-                                                                                                                          ).animateOnPageLoad(animationsMap['textOnPageLoadAnimation3']!),
-                                                                                                                        ),
-                                                                                                                      ].divide(SizedBox(width: 4.0)),
-                                                                                                                    ),
-                                                                                                                  ),
-                                                                                                                  Expanded(
-                                                                                                                    child: Row(
-                                                                                                                      mainAxisSize: MainAxisSize.max,
-                                                                                                                      children: [
-                                                                                                                        Expanded(
-                                                                                                                          child: Align(
+                                                                      InkWell(
+                                                                        splashColor:
+                                                                            Colors.transparent,
+                                                                        focusColor:
+                                                                            Colors.transparent,
+                                                                        hoverColor:
+                                                                            Colors.transparent,
+                                                                        highlightColor:
+                                                                            Colors.transparent,
+                                                                        onTap:
+                                                                            () async {
+                                                                          if (FFAppState()
+                                                                              .farmers
+                                                                              .containsMap(topClientsItem)) {
+                                                                            context.pushNamed(
+                                                                              FarmerProfileWidget.routeName,
+                                                                              queryParameters: {
+                                                                                'farmerInformation': serializeParam(
+                                                                                  functions.getFarmerByUuid(
+                                                                                      getJsonField(
+                                                                                        topClientsItem,
+                                                                                        r'''$.uuid''',
+                                                                                      ).toString(),
+                                                                                      FFAppState().farmers.toList()),
+                                                                                  ParamType.JSON,
+                                                                                ),
+                                                                              }.withoutNulls,
+                                                                              extra: <String, dynamic>{
+                                                                                '__transition_info__': TransitionInfo(
+                                                                                  hasTransition: true,
+                                                                                  transitionType: PageTransitionType.rightToLeft,
+                                                                                  duration: Duration(milliseconds: 500),
+                                                                                ),
+                                                                              },
+                                                                            );
+                                                                          }
+                                                                        },
+                                                                        child:
+                                                                            Row(
+                                                                          mainAxisSize:
+                                                                              MainAxisSize.max,
+                                                                          children: [
+                                                                            Expanded(
+                                                                              child: Padding(
+                                                                                padding: EdgeInsetsDirectional.fromSTEB(24.0, 0.0, 24.0, 0.0),
+                                                                                child: Column(
+                                                                                  mainAxisSize: MainAxisSize.max,
+                                                                                  children: [
+                                                                                    Expanded(
+                                                                                      child: Row(
+                                                                                        mainAxisSize: MainAxisSize.max,
+                                                                                        crossAxisAlignment: CrossAxisAlignment.center,
+                                                                                        children: [
+                                                                                          Expanded(
+                                                                                            flex: 10,
+                                                                                            child: Column(
+                                                                                              mainAxisSize: MainAxisSize.max,
+                                                                                              mainAxisAlignment: MainAxisAlignment.center,
+                                                                                              crossAxisAlignment: CrossAxisAlignment.start,
+                                                                                              children: [
+                                                                                                Expanded(
+                                                                                                  child: Row(
+                                                                                                    mainAxisSize: MainAxisSize.max,
+                                                                                                    children: [
+                                                                                                      Expanded(
+                                                                                                        flex: 3,
+                                                                                                        child: Row(
+                                                                                                          mainAxisSize: MainAxisSize.max,
+                                                                                                          children: [
+                                                                                                            Expanded(
+                                                                                                              flex: 6,
+                                                                                                              child: Container(
+                                                                                                                width: double.infinity,
+                                                                                                                height: 42.0,
+                                                                                                                decoration: BoxDecoration(
+                                                                                                                  color: FlutterFlowTheme.of(context).secondaryBackground,
+                                                                                                                ),
+                                                                                                                child: Column(
+                                                                                                                  mainAxisSize: MainAxisSize.max,
+                                                                                                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                                                                                                  children: [
+                                                                                                                    Expanded(
+                                                                                                                      child: Row(
+                                                                                                                        mainAxisSize: MainAxisSize.max,
+                                                                                                                        children: [
+                                                                                                                          Align(
                                                                                                                             alignment: AlignmentDirectional(-1.0, 0.0),
                                                                                                                             child: Text(
-                                                                                                                              valueOrDefault<String>(
+                                                                                                                              '${valueOrDefault<String>(
                                                                                                                                 getJsonField(
                                                                                                                                   topClientsItem,
-                                                                                                                                  r'''$.nrc''',
+                                                                                                                                  r'''$.first_name''',
                                                                                                                                 )?.toString(),
-                                                                                                                                '360140/10/1',
-                                                                                                                              ),
+                                                                                                                                'Mweemba',
+                                                                                                                              )} ${valueOrDefault<String>(
+                                                                                                                                getJsonField(
+                                                                                                                                  topClientsItem,
+                                                                                                                                  r'''$.surname''',
+                                                                                                                                )?.toString(),
+                                                                                                                                'Simuyi',
+                                                                                                                              )}',
                                                                                                                               textAlign: TextAlign.start,
                                                                                                                               maxLines: 1,
                                                                                                                               style: FlutterFlowTheme.of(context).bodySmall.override(
                                                                                                                                     fontFamily: 'Helvetica Display Now',
-                                                                                                                                    color: FlutterFlowTheme.of(context).secondaryText,
+                                                                                                                                    color: FlutterFlowTheme.of(context).primaryText,
                                                                                                                                     fontSize: 17.0,
                                                                                                                                     letterSpacing: 0.4,
-                                                                                                                                    fontWeight: FontWeight.normal,
+                                                                                                                                    fontWeight: FontWeight.bold,
                                                                                                                                   ),
-                                                                                                                            ).animateOnPageLoad(animationsMap['textOnPageLoadAnimation4']!),
+                                                                                                                            ).animateOnPageLoad(animationsMap['textOnPageLoadAnimation3']!),
                                                                                                                           ),
-                                                                                                                        ),
-                                                                                                                      ],
+                                                                                                                        ].divide(SizedBox(width: 4.0)),
+                                                                                                                      ),
                                                                                                                     ),
-                                                                                                                  ),
-                                                                                                                ].divide(SizedBox(height: 2.0)),
-                                                                                                              ),
-                                                                                                            ).animateOnPageLoad(animationsMap['containerOnPageLoadAnimation2']!),
-                                                                                                          ),
-                                                                                                        ].divide(SizedBox(width: 12.0)),
+                                                                                                                    Expanded(
+                                                                                                                      child: Row(
+                                                                                                                        mainAxisSize: MainAxisSize.max,
+                                                                                                                        children: [
+                                                                                                                          Expanded(
+                                                                                                                            child: Align(
+                                                                                                                              alignment: AlignmentDirectional(-1.0, 0.0),
+                                                                                                                              child: Text(
+                                                                                                                                valueOrDefault<String>(
+                                                                                                                                  getJsonField(
+                                                                                                                                    topClientsItem,
+                                                                                                                                    r'''$.nrc''',
+                                                                                                                                  )?.toString(),
+                                                                                                                                  '360140/10/1',
+                                                                                                                                ),
+                                                                                                                                textAlign: TextAlign.start,
+                                                                                                                                maxLines: 1,
+                                                                                                                                style: FlutterFlowTheme.of(context).bodySmall.override(
+                                                                                                                                      fontFamily: 'Helvetica Display Now',
+                                                                                                                                      color: FlutterFlowTheme.of(context).secondaryText,
+                                                                                                                                      fontSize: 17.0,
+                                                                                                                                      letterSpacing: 0.4,
+                                                                                                                                      fontWeight: FontWeight.normal,
+                                                                                                                                    ),
+                                                                                                                              ).animateOnPageLoad(animationsMap['textOnPageLoadAnimation4']!),
+                                                                                                                            ),
+                                                                                                                          ),
+                                                                                                                        ],
+                                                                                                                      ),
+                                                                                                                    ),
+                                                                                                                  ].divide(SizedBox(height: 2.0)),
+                                                                                                                ),
+                                                                                                              ).animateOnPageLoad(animationsMap['containerOnPageLoadAnimation2']!),
+                                                                                                            ),
+                                                                                                          ].divide(SizedBox(width: 12.0)),
+                                                                                                        ),
                                                                                                       ),
-                                                                                                    ),
-                                                                                                  ],
+                                                                                                    ],
+                                                                                                  ),
                                                                                                 ),
-                                                                                              ),
-                                                                                            ],
+                                                                                              ],
+                                                                                            ),
                                                                                           ),
-                                                                                        ),
-                                                                                        Icon(
-                                                                                          FFIcons.kcircleCheckFilled,
-                                                                                          color: FlutterFlowTheme.of(context).primary,
-                                                                                          size: 17.0,
-                                                                                        ),
-                                                                                      ].divide(SizedBox(width: 16.0)),
+                                                                                          Icon(
+                                                                                            FFIcons.kcircleCheckFilled,
+                                                                                            color: FlutterFlowTheme.of(context).primary,
+                                                                                            size: 17.0,
+                                                                                          ),
+                                                                                        ].divide(SizedBox(width: 16.0)),
+                                                                                      ),
                                                                                     ),
-                                                                                  ),
-                                                                                ].divide(SizedBox(height: 6.0)),
-                                                                              ).animateOnPageLoad(animationsMap['columnOnPageLoadAnimation4']!),
+                                                                                  ].divide(SizedBox(height: 6.0)),
+                                                                                ).animateOnPageLoad(animationsMap['columnOnPageLoadAnimation4']!),
+                                                                              ),
                                                                             ),
-                                                                          ),
-                                                                        ],
+                                                                          ],
+                                                                        ),
                                                                       ),
                                                                       Divider(
                                                                         height:

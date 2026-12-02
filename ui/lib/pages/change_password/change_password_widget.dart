@@ -279,10 +279,17 @@ class _ChangePasswordWidgetState extends State<ChangePasswordWidget> {
                                                       ),
                                                       suffixIcon: InkWell(
                                                         onTap: () async {
-                                                          safeSetState(() => _model
-                                                                  .newPasswordTextFieldVisibility =
-                                                              !_model
-                                                                  .newPasswordTextFieldVisibility);
+                                                          await ffTogglePasswordVisibility(
+                                                            _model
+                                                                .newPasswordTextFieldFocusNode,
+                                                            _model
+                                                                .newPasswordTextFieldTextController,
+                                                            () => safeSetState(
+                                                                () => _model
+                                                                        .newPasswordTextFieldVisibility =
+                                                                    !_model
+                                                                        .newPasswordTextFieldVisibility),
+                                                          );
                                                         },
                                                         focusNode: _model
                                                             .newPasswordTextFieldPasswordVisibilityFocusNode
@@ -470,10 +477,17 @@ class _ChangePasswordWidgetState extends State<ChangePasswordWidget> {
                                                       ),
                                                       suffixIcon: InkWell(
                                                         onTap: () async {
-                                                          safeSetState(() => _model
-                                                                  .confirmPasswordTextFieldVisibility =
-                                                              !_model
-                                                                  .confirmPasswordTextFieldVisibility);
+                                                          await ffTogglePasswordVisibility(
+                                                            _model
+                                                                .confirmPasswordTextFieldFocusNode,
+                                                            _model
+                                                                .confirmPasswordTextFieldTextController,
+                                                            () => safeSetState(
+                                                                () => _model
+                                                                        .confirmPasswordTextFieldVisibility =
+                                                                    !_model
+                                                                        .confirmPasswordTextFieldVisibility),
+                                                          );
                                                         },
                                                         focusNode: _model
                                                             .confirmPasswordTextFieldPasswordVisibilityFocusNode

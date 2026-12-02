@@ -138,9 +138,9 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           path: FarmerProfileWidget.routePath,
           requireAuth: true,
           builder: (context, params) => FarmerProfileWidget(
-            uuid: params.getParam(
-              'uuid',
-              ParamType.String,
+            farmerInformation: params.getParam(
+              'farmerInformation',
+              ParamType.JSON,
             ),
           ),
         ),

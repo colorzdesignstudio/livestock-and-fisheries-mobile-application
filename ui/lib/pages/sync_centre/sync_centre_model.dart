@@ -1,6 +1,7 @@
 import '/components/nav_bar_widget.dart';
 import '/components/stats_dashboard_widget.dart';
 import '/flutter_flow/flutter_flow_util.dart';
+import '/index.dart';
 import 'sync_centre_widget.dart' show SyncCentreWidget;
 import 'package:flutter/material.dart';
 

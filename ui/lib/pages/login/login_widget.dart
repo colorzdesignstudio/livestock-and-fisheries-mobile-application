@@ -767,10 +767,16 @@ class _LoginWidgetState extends State<LoginWidget>
                                                         .primaryBackground,
                                                 suffixIcon: InkWell(
                                                   onTap: () async {
-                                                    safeSetState(() => _model
-                                                            .passwordMobileVisibility =
-                                                        !_model
-                                                            .passwordMobileVisibility);
+                                                    await ffTogglePasswordVisibility(
+                                                      _model
+                                                          .passwordMobileFocusNode,
+                                                      _model
+                                                          .passwordMobileTextController,
+                                                      () => safeSetState(() => _model
+                                                              .passwordMobileVisibility =
+                                                          !_model
+                                                              .passwordMobileVisibility),
+                                                    );
                                                   },
                                                   focusNode: _model
                                                       .passwordMobilePasswordVisibilityFocusNode
@@ -1117,24 +1123,30 @@ class _LoginWidgetState extends State<LoginWidget>
                                                                             false;
                                                                         safeSetState(
                                                                             () {});
-                                                                        _model.soundPlayer ??=
-                                                                            AudioPlayer();
-                                                                        if (_model
-                                                                            .soundPlayer!
-                                                                            .playing) {
+                                                                        if (FFAppState()
+                                                                            .sound) {
+                                                                          _model.soundPlayer ??=
+                                                                              AudioPlayer();
+                                                                          if (_model
+                                                                              .soundPlayer!
+                                                                              .playing) {
+                                                                            await _model.soundPlayer!.stop();
+                                                                          }
+                                                                          _model
+                                                                              .soundPlayer!
+                                                                              .setVolume(0.05);
                                                                           await _model
                                                                               .soundPlayer!
-                                                                              .stop();
+                                                                              .setAsset('assets/audios/success_sound.wav')
+                                                                              .then((_) => _model.soundPlayer!.play());
+                                                                        } else {
+                                                                          await Future
+                                                                              .delayed(
+                                                                            Duration(
+                                                                              milliseconds: 500,
+                                                                            ),
+                                                                          );
                                                                         }
-                                                                        _model
-                                                                            .soundPlayer!
-                                                                            .setVolume(0.1);
-                                                                        await _model
-                                                                            .soundPlayer!
-                                                                            .setAsset(
-                                                                                'assets/audios/success_sound.wav')
-                                                                            .then((_) =>
-                                                                                _model.soundPlayer!.play());
 
                                                                         context
                                                                             .pushNamed(

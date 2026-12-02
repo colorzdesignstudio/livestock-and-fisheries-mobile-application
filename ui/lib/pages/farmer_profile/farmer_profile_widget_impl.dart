@@ -1,4 +1,3 @@
-import '/auth/custom_auth/auth_util.dart';
 import '/backend/api_requests/api_calls.dart';
 import '/components/farm_details_widget.dart';
 import '/flutter_flow/ff_builtin_enums.dart';
@@ -7,8 +6,8 @@ import '/flutter_flow/flutter_flow_icon_button.dart';
 import '/flutter_flow/flutter_flow_theme.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import 'farmer_profile_widget_route.dart' as _route;
+import 'package:easy_debounce/easy_debounce.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/scheduler.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:mask_text_input_formatter/mask_text_input_formatter.dart';
@@ -21,10 +20,10 @@ export 'farmer_profile_model.dart';
 class FarmerProfileWidget extends StatefulWidget {
   const FarmerProfileWidget({
     super.key,
-    this.uuid,
+    required this.farmerInformation,
   });
 
-  final String? uuid;
+  final dynamic farmerInformation;
 
   static String get routeName => _route.FarmerProfileWidgetRoute.routeName;
   static set routeName(String value) =>
@@ -50,46 +49,30 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
     super.initState();
     _model = createModel(context, () => FarmerProfileModel());
 
-    // On page load action.
-    SchedulerBinding.instance.addPostFrameCallback((_) async {
-      _model.apiResult1j5 = await FarmersGroup.getFarmersUIDCall.call(
-        uuid: widget.uuid,
-        csrfToken: FFAppState().csrfToken,
-        jwt: currentAuthenticationToken,
-      );
-
-      if ((_model.apiResult1j5?.succeeded ?? true)) {
-        _model.farmerInformation = FarmersGroup.getFarmersUIDCall.data(
-          (_model.apiResult1j5?.jsonBody ?? ''),
-        );
-        safeSetState(() {});
-      }
-    });
-
     _model.newFarmerFirstNameTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.first_name''',
     ).toString());
     _model.newFarmerFirstNameFocusNode ??= FocusNode();
 
     _model.newFarmerMiddleNameTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.middle_name''',
     ).toString());
     _model.newFarmerMiddleNameFocusNode ??= FocusNode();
 
     _model.newFarmerSurnameTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.surname''',
     ).toString());
     _model.newFarmerSurnameFocusNode ??= FocusNode();
 
     _model.newFarmerNrcTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.nrc''',
     ).toString());
     _model.newFarmerNrcFocusNode ??= FocusNode();
@@ -99,7 +82,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
         initialText: _model.newFarmerNrcTextController?.text);
     _model.newFarmerPhoneTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.phone''',
     ).toString());
     _model.newFarmerPhoneFocusNode ??= FocusNode();
@@ -109,42 +92,42 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
         initialText: _model.newFarmerPhoneTextController?.text);
     _model.newFarmerHouseholdHeadTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
-      r'''$.surname''',
+      widget.farmerInformation,
+      r'''$.household_head_name''',
     ).toString());
     _model.newFarmerHouseholdHeadFocusNode ??= FocusNode();
 
     _model.newFarmerEmailTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.email''',
     ).toString());
     _model.newFarmerEmailFocusNode ??= FocusNode();
 
     _model.genderTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.gender''',
     ).toString());
     _model.genderFocusNode ??= FocusNode();
 
     _model.typeTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.farmer_type''',
     ).toString());
     _model.typeFocusNode ??= FocusNode();
 
     _model.newFarmerVillageTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.village''',
     ).toString());
     _model.newFarmerVillageFocusNode ??= FocusNode();
 
     _model.newFarmerGroupTextController ??= TextEditingController(
         text: getJsonField(
-      _model.farmerInformation,
+      widget.farmerInformation,
       r'''$.farmer_group''',
     ).toString());
     _model.newFarmerGroupFocusNode ??= FocusNode();
@@ -212,6 +195,144 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
             backgroundColor: FlutterFlowTheme.of(context).primaryText,
             iconTheme: IconThemeData(color: FlutterFlowTheme.of(context).white),
             automaticallyImplyLeading: true,
+            leading: Visibility(
+              visible: FFAppState().isConnected &&
+                  ((_model.firstName != null && _model.firstName != '') ||
+                      (_model.middleName != null && _model.middleName != '') ||
+                      (_model.surname != null && _model.surname != '') ||
+                      (_model.nrc != null && _model.nrc != '') ||
+                      (_model.phone != null && _model.phone != '') ||
+                      (_model.houseHoldName != null &&
+                          _model.houseHoldName != '') ||
+                      (_model.email != null && _model.email != '') ||
+                      (_model.gender != null && _model.gender != '') ||
+                      (_model.farmerType != null && _model.farmerType != '') ||
+                      (_model.village != null && _model.village != '') ||
+                      (_model.farmerGroup != null && _model.farmerGroup != '')),
+              child: Row(
+                mainAxisSize: MainAxisSize.max,
+                mainAxisAlignment: (FFMainAxisAlignment.center).flutterValue,
+                children: [
+                  if (FFAppState().isConnected &&
+                      ((_model.firstName != null && _model.firstName != '') ||
+                          (_model.middleName != null &&
+                              _model.middleName != '') ||
+                          (_model.surname != null && _model.surname != '') ||
+                          (_model.nrc != null && _model.nrc != '') ||
+                          (_model.phone != null && _model.phone != '') ||
+                          (_model.houseHoldName != null &&
+                              _model.houseHoldName != '') ||
+                          (_model.email != null && _model.email != '') ||
+                          (_model.gender != null && _model.gender != '') ||
+                          (_model.farmerType != null &&
+                              _model.farmerType != '') ||
+                          (_model.village != null && _model.village != '') ||
+                          (_model.farmerGroup != null &&
+                              _model.farmerGroup != '')))
+                    Expanded(
+                      child: FlutterFlowIconButton(
+                        borderRadius: 8.0,
+                        buttonSize: 40.0,
+                        hoverIconColor: FlutterFlowTheme.of(context).primary,
+                        icon: Icon(
+                          Icons.save,
+                          color: FlutterFlowTheme.of(context).white,
+                          size: 22.0,
+                        ),
+                        onPressed: () async {
+                          _model.editFarmer =
+                              await FarmersGroup.editFarmerCall.call(
+                            uuid: getJsonField(
+                              widget.farmerInformation,
+                              r'''$.uuid''',
+                            ).toString(),
+                            firstName:
+                                _model.newFarmerFirstNameTextController.text,
+                            middleName:
+                                _model.newFarmerMiddleNameTextController.text,
+                            surname: _model.newFarmerSurnameTextController.text,
+                            gender: _model.genderTextController.text,
+                            farmerType: _model.typeTextController.text,
+                            nrc: _model.newFarmerNrcTextController.text,
+                            phone: _model.newFarmerPhoneTextController.text,
+                            email: _model.newFarmerEmailTextController.text,
+                            village: _model.newFarmerVillageTextController.text,
+                            householdHeadName: _model
+                                .newFarmerHouseholdHeadTextController.text,
+                            farmerGroup:
+                                _model.newFarmerGroupTextController.text,
+                          );
+
+                          if ((_model.editFarmer?.succeeded ?? true)) {
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              SnackBar(
+                                content: Text(
+                                  'Farmer details saved locally and queued to sync.',
+                                  style: TextStyle(
+                                    fontFamily: 'Helvetica Display Now',
+                                    color: FlutterFlowTheme.of(context).white,
+                                    fontSize: 15.0,
+                                  ),
+                                ),
+                                duration: Duration(milliseconds: 3000),
+                                backgroundColor:
+                                    FlutterFlowTheme.of(context).secondary,
+                              ),
+                            );
+                            context.safePop();
+                          } else {
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              SnackBar(
+                                content: Text(
+                                  'Something went wrong, please try again later.',
+                                  style: TextStyle(
+                                    fontFamily: 'Helvetica Display Now',
+                                    color: FlutterFlowTheme.of(context).white,
+                                    fontSize: 15.0,
+                                  ),
+                                ),
+                                duration: Duration(milliseconds: 3000),
+                                backgroundColor:
+                                    FlutterFlowTheme.of(context).red1,
+                              ),
+                            );
+                            context.safePop();
+                          }
+
+                          safeSetState(() {});
+                        },
+                      ),
+                    ),
+                  if (!((_model.firstName != null && _model.firstName != '') ||
+                      (_model.middleName != null && _model.middleName != '') ||
+                      (_model.surname != null && _model.surname != '') ||
+                      (_model.nrc != null && _model.nrc != '') ||
+                      (_model.phone != null && _model.phone != '') ||
+                      (_model.houseHoldName != null &&
+                          _model.houseHoldName != '') ||
+                      (_model.email != null && _model.email != '') ||
+                      (_model.gender != null && _model.gender != '') ||
+                      (_model.farmerType != null && _model.farmerType != '') ||
+                      (_model.village != null && _model.village != '') ||
+                      (_model.farmerGroup != null && _model.farmerGroup != '')))
+                    Expanded(
+                      child: FlutterFlowIconButton(
+                        borderRadius: 8.0,
+                        buttonSize: 40.0,
+                        hoverIconColor: FlutterFlowTheme.of(context).primary,
+                        icon: Icon(
+                          Icons.arrow_back,
+                          color: FlutterFlowTheme.of(context).white,
+                          size: 22.0,
+                        ),
+                        onPressed: () async {
+                          context.safePop();
+                        },
+                      ),
+                    ),
+                ],
+              ),
+            ),
             title: Text(
               FFLocalizations.of(context).getText(
                 'f69s8erf' /* Farmer Record */,
@@ -358,7 +479,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                           primary: false,
                           shrinkWrap: true,
                           children: [
-                            if (_model.farmerInformation != null)
+                            if (widget.farmerInformation != null)
                               Column(
                                 mainAxisSize: MainAxisSize.max,
                                 mainAxisAlignment:
@@ -446,6 +567,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerFirstNameTextController,
                                             focusNode: _model
                                                 .newFarmerFirstNameFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerFirstNameTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.firstName = _model
+                                                    .newFarmerFirstNameTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             textCapitalization:
                                                 TextCapitalization.words,
                                             obscureText: false,
@@ -453,8 +585,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                               labelText:
                                                   FFLocalizations.of(context)
                                                       .getText(
-                                                'onp4tj8u' /* First name */,
+                                                'onp4tj8u' /* First Name */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -509,7 +650,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .override(
                                                   fontFamily:
                                                       'Helvetica Display Now',
-                                                  fontSize: 15.0,
+                                                  fontSize: 15.5,
                                                   letterSpacing: 0.4,
                                                 ),
                                             maxLines: null,
@@ -536,6 +677,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerMiddleNameTextController,
                                             focusNode: _model
                                                 .newFarmerMiddleNameFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerMiddleNameTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.middleName = _model
+                                                    .newFarmerMiddleNameTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             textCapitalization:
                                                 TextCapitalization.words,
                                             obscureText: false,
@@ -543,8 +695,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                               labelText:
                                                   FFLocalizations.of(context)
                                                       .getText(
-                                                'dgz28l2j' /* Middle name */,
+                                                'dgz28l2j' /* Middle Name */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -599,7 +760,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .override(
                                                   fontFamily:
                                                       'Helvetica Display Now',
-                                                  fontSize: 15.0,
+                                                  fontSize: 15.5,
                                                   letterSpacing: 0.4,
                                                 ),
                                             maxLines: null,
@@ -626,6 +787,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerSurnameTextController,
                                             focusNode: _model
                                                 .newFarmerSurnameFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerSurnameTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.surname = _model
+                                                    .newFarmerSurnameTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             textCapitalization:
                                                 TextCapitalization.words,
                                             obscureText: false,
@@ -635,6 +807,15 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                       .getText(
                                                 'r6sknpcx' /* Surname */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -689,7 +870,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .override(
                                                   fontFamily:
                                                       'Helvetica Display Now',
-                                                  fontSize: 15.0,
+                                                  fontSize: 15.5,
                                                   letterSpacing: 0.4,
                                                 ),
                                             maxLines: null,
@@ -716,6 +897,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerNrcTextController,
                                             focusNode:
                                                 _model.newFarmerNrcFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerNrcTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.nrc = _model
+                                                    .newFarmerNrcTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             textCapitalization:
                                                 TextCapitalization.none,
                                             obscureText: false,
@@ -723,8 +915,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                               labelText:
                                                   FFLocalizations.of(context)
                                                       .getText(
-                                                'mb55ra72' /* NRC number */,
+                                                'mb55ra72' /* NRC Number */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -792,7 +993,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .override(
                                                   fontFamily:
                                                       'Helvetica Display Now',
-                                                  fontSize: 15.0,
+                                                  fontSize: 15.5,
                                                   letterSpacing: 0.4,
                                                 ),
                                             maxLines: null,
@@ -808,13 +1009,33 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerPhoneTextController,
                                             focusNode:
                                                 _model.newFarmerPhoneFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerPhoneTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.phone = _model
+                                                    .newFarmerPhoneTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             obscureText: false,
                                             decoration: InputDecoration(
                                               labelText:
                                                   FFLocalizations.of(context)
                                                       .getText(
-                                                'hrgi10y9' /* Phone number */,
+                                                'hrgi10y9' /* Phone Number */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -882,7 +1103,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .override(
                                                   fontFamily:
                                                       'Helvetica Display Now',
-                                                  fontSize: 15.0,
+                                                  fontSize: 15.5,
                                                   letterSpacing: 0.4,
                                                 ),
                                             maxLines: null,
@@ -900,6 +1121,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerHouseholdHeadTextController,
                                             focusNode: _model
                                                 .newFarmerHouseholdHeadFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerHouseholdHeadTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.houseHoldName = _model
+                                                    .newFarmerHouseholdHeadTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             textCapitalization:
                                                 TextCapitalization.sentences,
                                             obscureText: false,
@@ -907,8 +1139,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                               labelText:
                                                   FFLocalizations.of(context)
                                                       .getText(
-                                                'qwpg2zc9' /* Household head name */,
+                                                'qwpg2zc9' /* Household Head Name */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -967,7 +1208,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                   FlutterFlowTheme.of(context)
                                                       .primaryText,
                                               fontWeight: FontWeight.normal,
-                                              fontSize: 15.0,
+                                              fontSize: 15.5,
                                             ),
                                             maxLines: null,
                                             validator: _model
@@ -993,6 +1234,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerEmailTextController,
                                             focusNode:
                                                 _model.newFarmerEmailFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerEmailTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.email = _model
+                                                    .newFarmerEmailTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             obscureText: false,
                                             decoration: InputDecoration(
                                               labelText:
@@ -1000,6 +1252,15 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                       .getText(
                                                 '63nzy0ls' /* Email */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -1058,7 +1319,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                   FlutterFlowTheme.of(context)
                                                       .primaryText,
                                               fontWeight: FontWeight.normal,
-                                              fontSize: 15.0,
+                                              fontSize: 15.5,
                                             ),
                                             maxLines: null,
                                             keyboardType:
@@ -1072,6 +1333,16 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                             controller:
                                                 _model.genderTextController,
                                             focusNode: _model.genderFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.genderTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.gender = _model
+                                                    .genderTextController.text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             obscureText: false,
                                             decoration: InputDecoration(
                                               labelText:
@@ -1079,6 +1350,15 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                       .getText(
                                                 'ih9hy5zb' /* Gender */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -1137,7 +1417,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                   FlutterFlowTheme.of(context)
                                                       .primaryText,
                                               fontWeight: FontWeight.normal,
-                                              fontSize: 15.0,
+                                              fontSize: 15.5,
                                             ),
                                             maxLines: null,
                                             keyboardType:
@@ -1151,6 +1431,16 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                             controller:
                                                 _model.typeTextController,
                                             focusNode: _model.typeFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.typeTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.farmerType = _model
+                                                    .typeTextController.text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             obscureText: false,
                                             decoration: InputDecoration(
                                               labelText:
@@ -1158,6 +1448,15 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                       .getText(
                                                 '6bn6tdhd' /* Farmer Type */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -1216,7 +1515,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                   FlutterFlowTheme.of(context)
                                                       .primaryText,
                                               fontWeight: FontWeight.normal,
-                                              fontSize: 15.0,
+                                              fontSize: 15.5,
                                             ),
                                             maxLines: null,
                                             keyboardType:
@@ -1231,6 +1530,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerVillageTextController,
                                             focusNode: _model
                                                 .newFarmerVillageFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerVillageTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.village = _model
+                                                    .newFarmerVillageTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             obscureText: false,
                                             decoration: InputDecoration(
                                               labelText:
@@ -1238,6 +1548,15 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                       .getText(
                                                 'c0w76sof' /* Village */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -1296,7 +1615,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                   FlutterFlowTheme.of(context)
                                                       .primaryText,
                                               fontWeight: FontWeight.normal,
-                                              fontSize: 15.0,
+                                              fontSize: 15.5,
                                             ),
                                             maxLines: null,
                                             validator: _model
@@ -1308,6 +1627,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                 .newFarmerGroupTextController,
                                             focusNode:
                                                 _model.newFarmerGroupFocusNode,
+                                            onChanged: (_) =>
+                                                EasyDebounce.debounce(
+                                              '_model.newFarmerGroupTextController',
+                                              Duration(milliseconds: 2000),
+                                              () async {
+                                                _model.farmerGroup = _model
+                                                    .newFarmerGroupTextController
+                                                    .text;
+                                                safeSetState(() {});
+                                              },
+                                            ),
                                             textCapitalization:
                                                 TextCapitalization.sentences,
                                             obscureText: false,
@@ -1315,8 +1645,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                               labelText:
                                                   FFLocalizations.of(context)
                                                       .getText(
-                                                'je574qrr' /* Farmer group/cooperative */,
+                                                'je574qrr' /* Farmer Group/Cooperative */,
                                               ),
+                                              labelStyle:
+                                                  FlutterFlowTheme.of(context)
+                                                      .bodyMedium
+                                                      .override(
+                                                        fontFamily:
+                                                            'Helvetica Display Now',
+                                                        fontSize: 15.5,
+                                                        letterSpacing: 0.4,
+                                                      ),
                                               hintText:
                                                   FFLocalizations.of(context)
                                                       .getText(
@@ -1375,7 +1714,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                   FlutterFlowTheme.of(context)
                                                       .primaryText,
                                               fontWeight: FontWeight.normal,
-                                              fontSize: 15.0,
+                                              fontSize: 15.5,
                                             ),
                                             maxLines: null,
                                             validator: _model
@@ -1414,7 +1753,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                   alignment: AlignmentDirectional(0.0, 1.0),
                   child: Padding(
                     padding:
-                        EdgeInsetsDirectional.fromSTEB(6.0, 0.0, 20.0, 6.0),
+                        EdgeInsetsDirectional.fromSTEB(6.0, 0.0, 20.0, 40.0),
                     child: Row(
                       mainAxisSize: MainAxisSize.max,
                       mainAxisAlignment: MainAxisAlignment.end,
@@ -1496,11 +1835,17 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                             size: 22.0,
                                           ),
                                           onPressed: () async {
-                                            if (_model.phone != null &&
-                                                _model.phone != '') {
+                                            if (getJsonField(
+                                                  widget.farmerInformation,
+                                                  r'''$.phone''',
+                                                ) !=
+                                                null) {
                                               await launchUrl(Uri(
                                                 scheme: 'tel',
-                                                path: _model.phone!,
+                                                path: getJsonField(
+                                                  widget.farmerInformation,
+                                                  r'''$.phone''',
+                                                ).toString(),
                                               ));
                                             } else {
                                               ScaffoldMessenger.of(context)
@@ -1626,7 +1971,7 @@ class _FarmerProfileWidgetState extends State<FarmerProfileWidget>
                                                     },
                                                     child: FarmDetailsWidget(
                                                       farms: getJsonField(
-                                                        _model
+                                                        widget
                                                             .farmerInformation,
                                                         r'''$.farms[:]''',
                                                         true,

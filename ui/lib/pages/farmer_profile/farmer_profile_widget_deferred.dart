@@ -14,10 +14,10 @@ final _loader = FFDeferredPageLoader(implementation.loadLibrary);
 class FarmerProfileWidget extends StatelessWidget {
   const FarmerProfileWidget({
     super.key,
-    this.uuid,
+    required this.farmerInformation,
   });
 
-  final String? uuid;
+  final dynamic farmerInformation;
   static String get routeName => _route.FarmerProfileWidgetRoute.routeName;
   static set routeName(String value) =>
       _route.FarmerProfileWidgetRoute.routeName = value;
@@ -30,7 +30,7 @@ class FarmerProfileWidget extends StatelessWidget {
         loader: _loader,
         reload: () => _reloadApp(),
         builder: (context) => implementation.FarmerProfileWidget(
-          uuid: uuid,
+          farmerInformation: farmerInformation,
         ),
       );
 }

@@ -18,6 +18,8 @@ class LoginModel extends FlutterFlowModel<LoginWidget> {
 
   bool show = true;
 
+  bool? emailExists;
+
   ///  State fields for stateful widgets in this page.
 
   // Stores action output result for [Backend Call - API (Get Coordinates Reverse)] action in Login widget.
